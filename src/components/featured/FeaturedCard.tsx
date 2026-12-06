@@ -21,7 +21,7 @@ export function FeaturedCard({ game, onOpen }: { game: Game; onOpen: (game: Game
         </h3>
       </div>
       <div className="mt-6 flex items-end justify-between gap-3 px-5 pb-5">
-        <PriceTag priceArs={game.priceArs} />
+        <PriceTag priceArs={game.priceArs} hidden={game.hidePrice} />
         <WhatsAppButton
           href={buildGameWhatsAppUrl(game)}
           onClick={(e) => e.stopPropagation()}

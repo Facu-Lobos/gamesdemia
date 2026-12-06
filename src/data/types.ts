@@ -6,6 +6,7 @@ export interface Game {
   platform: Platform
   priceArs: number
   description?: string
+  hidePrice?: boolean
   videoId?: string
   coverImageUrl?: string
 }

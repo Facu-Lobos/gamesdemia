@@ -1,4 +1,4 @@
 [
-  {"id": "gta-6-standard", "title": "Grand Theft Auto VI - Standard Edition", "platform": "PS5", "description": "Consultar stock", "precioProveedor": 64286},
-  {"id": "gta-6-ultimate", "title": "Grand Theft Auto VI - Ultimate Edition", "platform": "PS5", "description": "Consultar stock", "precioProveedor": 76000}
+  {"id": "gta-6-standard", "title": "Grand Theft Auto VI - Standard Edition", "platform": "PS5", "hidePrice": true, "precioProveedor": 64286},
+  {"id": "gta-6-ultimate", "title": "Grand Theft Auto VI - Ultimate Edition", "platform": "PS5", "hidePrice": true, "precioProveedor": 76000}
 ]

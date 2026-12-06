@@ -2,7 +2,7 @@
   "meta": {
     "offerExpiration": "14/12/2026",
     "totalCount": 201,
-    "generatedAt": "2026-12-06T15:56:06.676Z",
+    "generatedAt": "2026-12-06T16:22:43.048Z",
     "sourceFile": "lista_proveedor.txt"
   },
   "games": [
@@ -11,614 +11,614 @@
       "title": "Alien: Isolation - THE COLLECTION",
       "platform": "PS4/PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/413/4131dcfd37e114c15a5a5eb7269f5dd7.jpeg",
-      "videoId": "JOrTDgRMso8"
+      "videoId": "JOrTDgRMso8",
+      "coverImageUrl": "https://media.rawg.io/media/games/413/4131dcfd37e114c15a5a5eb7269f5dd7.jpeg"
     },
     {
       "id": "assassin-s-creed-mirage-deluxe-edition-espanol",
       "title": "Assassin's Creed Mirage Deluxe Edition ESPAÑOL",
       "platform": "PS4/PS5",
       "priceArs": 22500,
-      "coverImageUrl": "https://media.rawg.io/media/games/fbd/fbd0128013b7965904be571e75fb30c0.jpg",
-      "videoId": "tSnW0yA8NB0"
+      "videoId": "tSnW0yA8NB0",
+      "coverImageUrl": "https://media.rawg.io/media/games/fbd/fbd0128013b7965904be571e75fb30c0.jpg"
     },
     {
       "id": "assassin-s-creed-mythology-pack",
       "title": "Assassin's Creed Mythology pack",
       "platform": "PS4/PS5",
       "priceArs": 38000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/c91/c91b1a7aabc44031dc7511a7a6633a80.jpg",
-      "videoId": "tIqRcsuZxbg"
+      "videoId": "tIqRcsuZxbg",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/c91/c91b1a7aabc44031dc7511a7a6633a80.jpg"
     },
     {
       "id": "assassin-s-creed-origins-deluxe-edition",
       "title": "Assassin's Creed Origins - DELUXE EDITION",
       "platform": "PS4/PS5",
       "priceArs": 14500,
-      "coverImageUrl": "https://media.rawg.io/media/games/336/336c6bd63d83cf8e59937ab8895d1240.jpg",
-      "videoId": "KGn6gvXwGJE"
+      "videoId": "KGn6gvXwGJE",
+      "coverImageUrl": "https://media.rawg.io/media/games/336/336c6bd63d83cf8e59937ab8895d1240.jpg"
     },
     {
       "id": "assassin-s-creed-valhalla-deluxe-espanol-latino",
       "title": "Assassin's Creed Valhalla Deluxe ESPAÑOL LATINO",
       "platform": "PS4/PS5",
       "priceArs": 24500,
-      "coverImageUrl": "https://media.rawg.io/media/games/934/9346092ae11bf7582c883869468171cc.jpg",
-      "videoId": "lHtytAZHT2k"
+      "videoId": "lHtytAZHT2k",
+      "coverImageUrl": "https://media.rawg.io/media/games/934/9346092ae11bf7582c883869468171cc.jpg"
     },
     {
       "id": "assassin-s-creed-valhalla-ragnarok-edition-espanol-latino",
       "title": "Assassin's Creed Valhalla Ragnarök Edition ESPAÑOL LATINO",
       "platform": "PS4/PS5",
       "priceArs": 30000,
-      "coverImageUrl": "https://media.rawg.io/media/games/934/9346092ae11bf7582c883869468171cc.jpg",
-      "videoId": "a4TaSeBLBYU"
+      "videoId": "a4TaSeBLBYU",
+      "coverImageUrl": "https://media.rawg.io/media/games/934/9346092ae11bf7582c883869468171cc.jpg"
     },
     {
       "id": "avatar-frontiers-of-pandora-edicion-desde-las-cenizas",
       "title": "Avatar: Frontiers of Pandora Edición Desde las Cenizas",
       "platform": "PS5",
       "priceArs": 24500,
-      "coverImageUrl": "https://media.rawg.io/media/games/983/9837c2e9a13a92c55c47327dfc22a81f.jpeg",
-      "videoId": "24Lc7E-Vt80"
+      "videoId": "24Lc7E-Vt80",
+      "coverImageUrl": "https://media.rawg.io/media/games/983/9837c2e9a13a92c55c47327dfc22a81f.jpeg"
     },
     {
       "id": "back-4-blood-deluxe-edition",
       "title": "Back 4 Blood: Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 6500,
-      "coverImageUrl": "https://media.rawg.io/media/games/4fe/4feffcec6315c5f5a96442a8444431ca.jpg",
-      "videoId": "dcS-05b8SIE"
+      "videoId": "dcS-05b8SIE",
+      "coverImageUrl": "https://media.rawg.io/media/games/4fe/4feffcec6315c5f5a96442a8444431ca.jpg"
     },
     {
       "id": "battlefield-1-revolution",
       "title": "Battlefield 1 Revolution",
       "platform": "PS4/PS5",
       "priceArs": 11500,
-      "coverImageUrl": "https://media.rawg.io/media/games/52b/52be77c9a8f45af6ada50ec59a3d643c.jpg",
-      "videoId": "e2jerZDvtG8"
+      "videoId": "e2jerZDvtG8",
+      "coverImageUrl": "https://media.rawg.io/media/games/52b/52be77c9a8f45af6ada50ec59a3d643c.jpg"
     },
     {
       "id": "battlefield-4-premium-edition",
       "title": "Battlefield 4 Premium Edition",
       "platform": "PS4/PS5",
       "priceArs": 11500,
-      "coverImageUrl": "https://media.rawg.io/media/games/ac7/ac7b8327343da12c971cfc418f390a11.jpg",
-      "videoId": "cC2bsG4vVG4"
+      "videoId": "cC2bsG4vVG4",
+      "coverImageUrl": "https://media.rawg.io/media/games/ac7/ac7b8327343da12c971cfc418f390a11.jpg"
     },
     {
       "id": "battlefield-v-definitive-edition",
       "title": "Battlefield V Definitive Edition",
       "platform": "PS4/PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/45b/45b57ed59de4b84effd8f6bc4b7bf515.jpg",
-      "videoId": "9OTkhsJUK0U"
+      "videoId": "9OTkhsJUK0U",
+      "coverImageUrl": "https://media.rawg.io/media/games/45b/45b57ed59de4b84effd8f6bc4b7bf515.jpg"
     },
     {
       "id": "ben-10",
       "title": "Ben 10",
       "platform": "PS4/PS5",
       "priceArs": 11000,
-      "coverImageUrl": "https://media.rawg.io/media/games/f4b/f4b1973b4ef4a2c64029065a99f8d60f.jpg",
-      "videoId": "L4Q00g0kloU"
+      "videoId": "L4Q00g0kloU",
+      "coverImageUrl": "https://media.rawg.io/media/games/f4b/f4b1973b4ef4a2c64029065a99f8d60f.jpg"
     },
     {
       "id": "borderlands-3-next-level-bundle",
       "title": "Borderlands 3 Next Level Bundle",
       "platform": "PS4/PS5",
       "priceArs": 5000,
-      "coverImageUrl": "https://media.rawg.io/media/games/9f1/9f1891779cb20f44de93cef33b067e50.jpg",
-      "videoId": "lIb1YYg473E"
+      "videoId": "lIb1YYg473E",
+      "coverImageUrl": "https://media.rawg.io/media/games/9f1/9f1891779cb20f44de93cef33b067e50.jpg"
     },
     {
       "id": "borderlands-3-ultimate-edition",
       "title": "Borderlands 3: Ultimate Edition",
       "platform": "PS4/PS5",
       "priceArs": 24500,
-      "coverImageUrl": "https://media.rawg.io/media/games/9f1/9f1891779cb20f44de93cef33b067e50.jpg",
-      "videoId": "PINqlmk8xXE"
+      "videoId": "PINqlmk8xXE",
+      "coverImageUrl": "https://media.rawg.io/media/games/9f1/9f1891779cb20f44de93cef33b067e50.jpg"
     },
     {
       "id": "borderlands-the-handsome-collection",
       "title": "Borderlands: The Handsome Collection",
       "platform": "PS4/PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/819/819cbc1d24837166b24299f5c8b68e07.jpg",
-      "videoId": "HWGP4p8u3Ig"
+      "videoId": "HWGP4p8u3Ig",
+      "coverImageUrl": "https://media.rawg.io/media/games/819/819cbc1d24837166b24299f5c8b68e07.jpg"
     },
     {
       "id": "call-of-duty-advanced-warfare-gold-edition",
       "title": "Call of Duty: Advanced Warfare Gold Edition",
       "platform": "PS4/PS5",
       "priceArs": 20000,
-      "coverImageUrl": "https://media.rawg.io/media/games/e05/e053aae547e0978ad90280a1a3d8f177.jpg",
-      "videoId": "YSp8ZqIKEIM"
+      "videoId": "YSp8ZqIKEIM",
+      "coverImageUrl": "https://media.rawg.io/media/games/e05/e053aae547e0978ad90280a1a3d8f177.jpg"
     },
     {
       "id": "call-of-duty-black-ops-4-espanol-latino",
       "title": "Call of Duty: Black Ops 4 ESPAÑOL LATINO",
       "platform": "PS4/PS5",
       "priceArs": 19000,
-      "coverImageUrl": "https://media.rawg.io/media/games/450/4501d8493e6ed172bd4982a16b56e580.jpg",
-      "videoId": "L4ssl2boDl8"
+      "videoId": "L4ssl2boDl8",
+      "coverImageUrl": "https://media.rawg.io/media/games/450/4501d8493e6ed172bd4982a16b56e580.jpg"
     },
     {
       "id": "call-of-duty-black-ops-cold-war-espanol-latino",
       "title": "Call of Duty: Black Ops Cold War ESPAÑOL LATINO",
       "platform": "PS4",
       "priceArs": 19000,
-      "coverImageUrl": "https://media.rawg.io/media/games/6b1/6b14dc4cc1785e396580c69165e55d2d.jpg",
-      "videoId": "JPD6E6DaW5c"
+      "videoId": "JPD6E6DaW5c",
+      "coverImageUrl": "https://media.rawg.io/media/games/6b1/6b14dc4cc1785e396580c69165e55d2d.jpg"
     },
     {
       "id": "call-of-duty-black-ops-cold-war-espanol-latino-1",
       "title": "Call of Duty: Black Ops Cold War ESPAÑOL LATINO",
       "platform": "PS5",
       "priceArs": 26000,
-      "coverImageUrl": "https://media.rawg.io/media/games/6b1/6b14dc4cc1785e396580c69165e55d2d.jpg",
-      "videoId": "JPD6E6DaW5c"
+      "videoId": "JPD6E6DaW5c",
+      "coverImageUrl": "https://media.rawg.io/media/games/6b1/6b14dc4cc1785e396580c69165e55d2d.jpg"
     },
     {
       "id": "call-of-duty-ghosts-gold-edition",
       "title": "Call of Duty: Ghosts Gold Edition",
       "platform": "PS4/PS5",
       "priceArs": 20000,
-      "coverImageUrl": "https://media.rawg.io/media/games/eb2/eb24800b4491701eca481e7c990bce4a.jpg",
-      "videoId": "tUBcYogq-3M"
+      "videoId": "tUBcYogq-3M",
+      "coverImageUrl": "https://media.rawg.io/media/games/eb2/eb24800b4491701eca481e7c990bce4a.jpg"
     },
     {
       "id": "call-of-duty-infinite-warfare",
       "title": "Call of Duty: Infinite Warfare",
       "platform": "PS4/PS5",
       "priceArs": 19000,
-      "coverImageUrl": "https://media.rawg.io/media/games/6f7/6f7341dd656910be2c2cda39193a7ec9.jpg",
-      "videoId": "f_Cfm7I3e5o"
+      "videoId": "f_Cfm7I3e5o",
+      "coverImageUrl": "https://media.rawg.io/media/games/6f7/6f7341dd656910be2c2cda39193a7ec9.jpg"
     },
     {
       "id": "call-of-duty-modern-warfare-2-campaign-remastered",
       "title": "Call of Duty: Modern Warfare 2 Campaign Remastered",
       "platform": "PS4/PS5",
       "priceArs": 8500,
-      "coverImageUrl": "https://media.rawg.io/media/games/526/52604f43739e5280b8e7ba040ae2c855.jpg",
-      "videoId": "x993FRC4rXA"
+      "videoId": "x993FRC4rXA",
+      "coverImageUrl": "https://media.rawg.io/media/games/526/52604f43739e5280b8e7ba040ae2c855.jpg"
     },
     {
       "id": "call-of-duty-modern-warfare-espanol-latino",
       "title": "Call of Duty: Modern Warfare ESPAÑOL LATINO",
       "platform": "PS4/PS5",
       "priceArs": 19000,
-      "coverImageUrl": "https://media.rawg.io/media/games/e43/e43f9f0a1429bd9332020ac5876bc693.jpg",
-      "videoId": "Scs7_H2qPq4"
+      "videoId": "Scs7_H2qPq4",
+      "coverImageUrl": "https://media.rawg.io/media/games/e43/e43f9f0a1429bd9332020ac5876bc693.jpg"
     },
     {
       "id": "call-of-duty-modern-warfare-ii-espanol-latino",
       "title": "Call of Duty: Modern Warfare II ESPAÑOL LATINO",
       "platform": "PS4/PS5",
       "priceArs": 24500,
-      "coverImageUrl": "https://media.rawg.io/media/games/9af/9af24c1886e2c7b52a4a2c65aa874638.jpg",
-      "videoId": "T57a2wE_hpk"
+      "videoId": "T57a2wE_hpk",
+      "coverImageUrl": "https://media.rawg.io/media/games/9af/9af24c1886e2c7b52a4a2c65aa874638.jpg"
     },
     {
       "id": "call-of-duty-modern-warfare-iii-espanol-latino",
       "title": "Call of Duty: Modern Warfare III ESPAÑOL LATINO",
       "platform": "PS4/PS5",
       "priceArs": 33500,
-      "coverImageUrl": "https://media.rawg.io/media/games/e9c/e9c042d14515eb3ff7cb4db9fe78e435.jpg",
-      "videoId": "7lECdNnBluw"
+      "videoId": "7lECdNnBluw",
+      "coverImageUrl": "https://media.rawg.io/media/games/e9c/e9c042d14515eb3ff7cb4db9fe78e435.jpg"
     },
     {
       "id": "call-of-duty-modern-warfare-remastered",
       "title": "Call of Duty: Modern Warfare Remastered",
       "platform": "PS4/PS5",
       "priceArs": 10500,
-      "coverImageUrl": "https://media.rawg.io/media/games/e43/e43f9f0a1429bd9332020ac5876bc693.jpg",
-      "videoId": "AFTFrcYAJ0Y"
+      "videoId": "AFTFrcYAJ0Y",
+      "coverImageUrl": "https://media.rawg.io/media/games/e43/e43f9f0a1429bd9332020ac5876bc693.jpg"
     },
     {
       "id": "call-of-duty-vanguard-espanol-espana",
       "title": "Call of Duty: Vanguard ESPAÑOL ESPAÑA",
       "platform": "PS5",
       "priceArs": 10000,
-      "coverImageUrl": "https://media.rawg.io/media/games/fa8/fa870a46d5e3e8cb1fa0a5e4f798ff2a.jpg",
-      "videoId": "zdVk4hHQTn0"
+      "videoId": "zdVk4hHQTn0",
+      "coverImageUrl": "https://media.rawg.io/media/games/fa8/fa870a46d5e3e8cb1fa0a5e4f798ff2a.jpg"
     },
     {
       "id": "call-of-duty-vanguard-espanol-latino",
       "title": "Call of Duty: Vanguard ESPAÑOL LATINO",
       "platform": "PS4",
       "priceArs": 26000,
-      "coverImageUrl": "https://media.rawg.io/media/games/fa8/fa870a46d5e3e8cb1fa0a5e4f798ff2a.jpg",
-      "videoId": "zdVk4hHQTn0"
+      "videoId": "zdVk4hHQTn0",
+      "coverImageUrl": "https://media.rawg.io/media/games/fa8/fa870a46d5e3e8cb1fa0a5e4f798ff2a.jpg"
     },
     {
       "id": "call-of-duty-vanguard-espanol-latino-1",
       "title": "Call of Duty: Vanguard ESPAÑOL LATINO",
       "platform": "PS5",
       "priceArs": 28000,
-      "coverImageUrl": "https://media.rawg.io/media/games/fa8/fa870a46d5e3e8cb1fa0a5e4f798ff2a.jpg",
-      "videoId": "zdVk4hHQTn0"
+      "videoId": "zdVk4hHQTn0",
+      "coverImageUrl": "https://media.rawg.io/media/games/fa8/fa870a46d5e3e8cb1fa0a5e4f798ff2a.jpg"
     },
     {
       "id": "crash-spyro-triple-play-bundle",
       "title": "Crash + Spyro Triple Play Bundle",
       "platform": "PS4/PS5",
       "priceArs": 11000,
-      "coverImageUrl": "https://media.rawg.io/media/games/54c/54c7c5f175d833395489520eb27c1d39.jpg",
-      "videoId": "QUgkCR1eBFw"
+      "videoId": "QUgkCR1eBFw",
+      "coverImageUrl": "https://media.rawg.io/media/games/54c/54c7c5f175d833395489520eb27c1d39.jpg"
     },
     {
       "id": "crash-bandicoot-crashiversary-bundle",
       "title": "Crash Bandicoot - Crashiversary Bundle",
       "platform": "PS4/PS5",
       "priceArs": 17500,
-      "coverImageUrl": "https://media.rawg.io/media/games/bc1/bc141ec3f4ca8d1d14f0ab4e4f9e654d.jpg",
-      "videoId": "63azfEGSXx4"
+      "videoId": "63azfEGSXx4",
+      "coverImageUrl": "https://media.rawg.io/media/games/bc1/bc141ec3f4ca8d1d14f0ab4e4f9e654d.jpg"
     },
     {
       "id": "crash-bandicoot-quadrilogy-bundle",
       "title": "Crash Bandicoot - Quadrilogy Bundle",
       "platform": "PS4/PS5",
       "priceArs": 14500,
-      "coverImageUrl": "https://media.rawg.io/media/games/bc1/bc141ec3f4ca8d1d14f0ab4e4f9e654d.jpg",
-      "videoId": "63azfEGSXx4"
+      "videoId": "63azfEGSXx4",
+      "coverImageUrl": "https://media.rawg.io/media/games/bc1/bc141ec3f4ca8d1d14f0ab4e4f9e654d.jpg"
     },
     {
       "id": "cronos-the-new-dawn",
       "title": "Cronos: The New Dawn",
       "platform": "PS5",
       "priceArs": 35500,
-      "coverImageUrl": "https://media.rawg.io/media/games/370/370a27962e860e9b01709ef3de60fffe.jpg",
-      "videoId": "5SAdHxpzb5U"
+      "videoId": "5SAdHxpzb5U",
+      "coverImageUrl": "https://media.rawg.io/media/games/370/370a27962e860e9b01709ef3de60fffe.jpg"
     },
     {
       "id": "cuphead-the-delicious-last-course",
       "title": "Cuphead & The Delicious Last Course",
       "platform": "PS4/PS5",
       "priceArs": 23000,
-      "coverImageUrl": "https://media.rawg.io/media/games/01b/01b85423bbfb5f8bc6bcf29dc0cfd6d9.jpg",
-      "videoId": "KF5y_zaMUzI"
+      "videoId": "KF5y_zaMUzI",
+      "coverImageUrl": "https://media.rawg.io/media/games/01b/01b85423bbfb5f8bc6bcf29dc0cfd6d9.jpg"
     },
     {
       "id": "dakar-18",
       "title": "Dakar 18",
       "platform": "PS4/PS5",
       "priceArs": 7000,
-      "coverImageUrl": "https://media.rawg.io/media/games/e5c/e5cbf9d14b4dea52cc53ce99ab4afa21.jpg",
-      "videoId": "cYFOSc1AN9g"
+      "videoId": "cYFOSc1AN9g",
+      "coverImageUrl": "https://media.rawg.io/media/games/e5c/e5cbf9d14b4dea52cc53ce99ab4afa21.jpg"
     },
     {
       "id": "dead-island-series-bundle",
       "title": "Dead Island - Series Bundle",
       "platform": "PS4/PS5",
       "priceArs": 12500,
-      "coverImageUrl": "https://media.rawg.io/media/games/56e/56ed40948bebaf1968234aa6e3c74771.jpg",
-      "videoId": "adcOJDLqh_s"
+      "videoId": "adcOJDLqh_s",
+      "coverImageUrl": "https://media.rawg.io/media/games/56e/56ed40948bebaf1968234aa6e3c74771.jpg"
     },
     {
       "id": "dead-island-2",
       "title": "Dead Island 2",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/games/9cd/9cd22ae5aebd922f96f2bc50efab83df.jpg",
-      "videoId": "Am8ET6CgJy8"
+      "videoId": "Am8ET6CgJy8",
+      "coverImageUrl": "https://media.rawg.io/media/games/9cd/9cd22ae5aebd922f96f2bc50efab83df.jpg"
     },
     {
       "id": "dead-space-digital-deluxe-edition",
       "title": "Dead Space Digital Deluxe Edition",
       "platform": "PS5",
       "priceArs": 11500,
-      "coverImageUrl": "https://media.rawg.io/media/games/ebd/ebdbb7eb52bd58b0e7fa4538d9757b60.jpg",
-      "videoId": "cTDJNZ9cK1w"
+      "videoId": "cTDJNZ9cK1w",
+      "coverImageUrl": "https://media.rawg.io/media/games/ebd/ebdbb7eb52bd58b0e7fa4538d9757b60.jpg"
     },
     {
       "id": "deathloop",
       "title": "DEATHLOOP",
       "platform": "PS5",
       "priceArs": 16000,
-      "coverImageUrl": "https://media.rawg.io/media/games/018/01857c5ff9579c48fa8bd76b4d83a946.jpg",
-      "videoId": "jziktWnfJcA"
+      "videoId": "jziktWnfJcA",
+      "coverImageUrl": "https://media.rawg.io/media/games/018/01857c5ff9579c48fa8bd76b4d83a946.jpg"
     },
     {
       "id": "demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2-ultimate-edition",
       "title": "Demon Slayer -Kimetsu no Yaiba - The Hinokami Chronicles 2 Ultimate Edition",
       "platform": "PS4/PS5",
       "priceArs": 46500,
-      "coverImageUrl": "https://media.rawg.io/media/games/e69/e69fae35b4e3afe8f6357c01fa6a0e6c.jpg",
-      "videoId": "ekgLgox2l8M"
+      "videoId": "ekgLgox2l8M",
+      "coverImageUrl": "https://media.rawg.io/media/games/e69/e69fae35b4e3afe8f6357c01fa6a0e6c.jpg"
     },
     {
       "id": "devil-may-cry-5-deluxe-vergil",
       "title": "Devil May Cry 5 Deluxe + Vergil",
       "platform": "PS4/PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/347/3475eb3197226739e1c7c98de1cdd9d9.jpg",
-      "videoId": "VI_dStD05EI"
+      "videoId": "VI_dStD05EI",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/347/3475eb3197226739e1c7c98de1cdd9d9.jpg"
     },
     {
       "id": "devil-may-cry-5-special-edition",
       "title": "Devil May Cry 5 Special Edition",
       "platform": "PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/9fb/9fbf956a16249def7625ab5dc3d09515.jpg",
-      "videoId": "VI_dStD05EI"
+      "videoId": "VI_dStD05EI",
+      "coverImageUrl": "https://media.rawg.io/media/games/9fb/9fbf956a16249def7625ab5dc3d09515.jpg"
     },
     {
       "id": "diablo-ii-iii-diablo-prime-evil-collection",
       "title": "Diablo II + III (Diablo Prime Evil Collection)",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/1e2/1e21096cf53f0426f26c1778b307287a.jpg",
-      "videoId": "iBDmuV_uCRs"
+      "videoId": "iBDmuV_uCRs",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/1e2/1e21096cf53f0426f26c1778b307287a.jpg"
     },
     {
       "id": "diablo-iii-eternal-collection",
       "title": "Diablo III: Eternal Collection",
       "platform": "PS4/PS5",
       "priceArs": 7000,
-      "coverImageUrl": "https://media.rawg.io/media/games/1e7/1e788787a5f0708b47cf5c7193816383.jpg",
-      "videoId": "oBRpJ2t-Yj0"
+      "videoId": "oBRpJ2t-Yj0",
+      "coverImageUrl": "https://media.rawg.io/media/games/1e7/1e788787a5f0708b47cf5c7193816383.jpg"
     },
     {
       "id": "dirt-5-year-one-edition",
       "title": "DIRT 5 Year One Edition",
       "platform": "PS4/PS5",
       "priceArs": 20000,
-      "coverImageUrl": "https://media.rawg.io/media/games/9c7/9c7dd09596246993169b356d7c1facf0.jpg",
-      "videoId": "cEwzdTcFeYA"
+      "videoId": "cEwzdTcFeYA",
+      "coverImageUrl": "https://media.rawg.io/media/games/9c7/9c7dd09596246993169b356d7c1facf0.jpg"
     },
     {
       "id": "dirt-rally-2-0",
       "title": "DiRT Rally 2.0",
       "platform": "PS4/PS5",
       "priceArs": 19000,
-      "coverImageUrl": "https://media.rawg.io/media/games/8f3/8f306808c45a4dbe0cd698e0b142af08.jpg",
-      "videoId": "qPJ26jBBs94"
+      "videoId": "qPJ26jBBs94",
+      "coverImageUrl": "https://media.rawg.io/media/games/8f3/8f306808c45a4dbe0cd698e0b142af08.jpg"
     },
     {
       "id": "dishonored-definitive-edition",
       "title": "Dishonored Definitive Edition",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/games/4e6/4e6e8e7f50c237d76f38f3c885dae3d2.jpg",
-      "videoId": "hbZI08Wxd-k"
+      "videoId": "hbZI08Wxd-k",
+      "coverImageUrl": "https://media.rawg.io/media/games/4e6/4e6e8e7f50c237d76f38f3c885dae3d2.jpg"
     },
     {
       "id": "dishonored-death-of-the-outsider-lote-deluxe",
       "title": "Dishonored: Death of the Outsider - Lote Deluxe",
       "platform": "PS4/PS5",
       "priceArs": 18500,
-      "coverImageUrl": "https://media.rawg.io/media/games/742/74276457ebb9466e11d75a2be7722265.jpg",
-      "videoId": "X7tDZM--dfo"
+      "videoId": "X7tDZM--dfo",
+      "coverImageUrl": "https://media.rawg.io/media/games/742/74276457ebb9466e11d75a2be7722265.jpg"
     },
     {
       "id": "doom-2016",
       "title": "DOOM (2016)",
       "platform": "PS4/PS5",
       "priceArs": 7000,
-      "coverImageUrl": "https://media.rawg.io/media/games/587/587588c64afbff80e6f444eb2e46f9da.jpg",
-      "videoId": "rFgxd-PXfU0"
+      "videoId": "rFgxd-PXfU0",
+      "coverImageUrl": "https://media.rawg.io/media/games/587/587588c64afbff80e6f444eb2e46f9da.jpg"
     },
     {
       "id": "doom-eternal-deluxe-edition",
       "title": "DOOM Eternal Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 20500,
-      "coverImageUrl": "https://media.rawg.io/media/games/3ea/3ea3c9bbd940b6cb7f2139e42d3d443f.jpg",
-      "videoId": "6BiY0Yxav-M"
+      "videoId": "6BiY0Yxav-M",
+      "coverImageUrl": "https://media.rawg.io/media/games/3ea/3ea3c9bbd940b6cb7f2139e42d3d443f.jpg"
     },
     {
       "id": "dragon-age-inquisition-deluxe-edition",
       "title": "Dragon Age: Inquisition Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/games/260/26023c855f1769a93411d6a7ea084632.jpeg",
-      "videoId": "M2Qsvm_EtkA"
+      "videoId": "M2Qsvm_EtkA",
+      "coverImageUrl": "https://media.rawg.io/media/games/260/26023c855f1769a93411d6a7ea084632.jpeg"
     },
     {
       "id": "dragon-ball-fighterz-legendary-edition",
       "title": "DRAGON BALL FighterZ - Legendary Edition",
       "platform": "PS4/PS5",
       "priceArs": 33000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/cd4/cd4fd26818c285c8e9d36832a1726411.jpg",
-      "videoId": "v3dKvhvDqfc"
+      "videoId": "v3dKvhvDqfc",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/cd4/cd4fd26818c285c8e9d36832a1726411.jpg"
     },
     {
       "id": "dragon-ball-xenoverse",
       "title": "Dragon Ball Xenoverse",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/games/729/729822a7ac978607241a310677c7775d.jpg",
-      "videoId": "912l6NX5lrY"
+      "videoId": "912l6NX5lrY",
+      "coverImageUrl": "https://media.rawg.io/media/games/729/729822a7ac978607241a310677c7775d.jpg"
     },
     {
       "id": "dragon-ball-xenoverse-1-and-2-bundle",
       "title": "Dragon Ball Xenoverse 1 and 2 Bundle",
       "platform": "PS4/PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/729/729822a7ac978607241a310677c7775d.jpg",
-      "videoId": "912l6NX5lrY"
+      "videoId": "912l6NX5lrY",
+      "coverImageUrl": "https://media.rawg.io/media/games/729/729822a7ac978607241a310677c7775d.jpg"
     },
     {
       "id": "dragon-ball-z-kakarot-master-edition",
       "title": "DRAGON BALL Z : KAKAROT - MASTER EDITION",
       "platform": "PS4/PS5",
       "priceArs": 57500,
-      "coverImageUrl": "https://media.rawg.io/media/games/cf0/cf062fb221995e3e04294ba5f9dabbb9.jpg",
-      "videoId": "30iZcdVAJPI"
+      "videoId": "30iZcdVAJPI",
+      "coverImageUrl": "https://media.rawg.io/media/games/cf0/cf062fb221995e3e04294ba5f9dabbb9.jpg"
     },
     {
       "id": "dragon-ball-z-kakarot",
       "title": "DRAGON BALL Z: KAKAROT",
       "platform": "PS4/PS5",
       "priceArs": 19000,
-      "coverImageUrl": "https://media.rawg.io/media/games/cf0/cf062fb221995e3e04294ba5f9dabbb9.jpg",
-      "videoId": "RoAG2g8oXQw"
+      "videoId": "RoAG2g8oXQw",
+      "coverImageUrl": "https://media.rawg.io/media/games/cf0/cf062fb221995e3e04294ba5f9dabbb9.jpg"
     },
     {
       "id": "dragon-ball-sparking-zero-edicion-super-limit-breaking-neo",
       "title": "DRAGON BALL: Sparking! ZERO - Edición Super Limit-Breaking NEO",
       "platform": "PS5",
       "priceArs": 64500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/64f/64fdee7e7b863fbc22460cb8e38614b9.jpg",
-      "videoId": "LplrQJdaIVY"
+      "videoId": "LplrQJdaIVY",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/64f/64fdee7e7b863fbc22460cb8e38614b9.jpg"
     },
     {
       "id": "dragon-quest-vii-reimagined",
       "title": "DRAGON QUEST VII Reimagined",
       "platform": "PS4/PS5",
       "priceArs": 46500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/bff/bffdba5be1fff8265e01ab0e08d7cca8.jpg",
-      "videoId": "KGkHQsvMmWc"
+      "videoId": "KGkHQsvMmWc",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/bff/bffdba5be1fff8265e01ab0e08d7cca8.jpg"
     },
     {
       "id": "dragon-quest-xi-s-ecos-de-un-pasado-perdido-edicion-definitiva",
       "title": "DRAGON QUEST XI S: Ecos de un pasado perdido - Edición definitiva",
       "platform": "PS4/PS5",
       "priceArs": 24500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/7af/7afce909f5f8510015209451984b683e.jpg",
-      "videoId": "i6t1KhMPfM4"
+      "videoId": "i6t1KhMPfM4",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/7af/7afce909f5f8510015209451984b683e.jpg"
     },
     {
       "id": "dying-light-essentials-edition",
       "title": "Dying Light - Essentials Edition",
       "platform": "PS4/PS5",
       "priceArs": 5500,
-      "coverImageUrl": "https://media.rawg.io/media/games/c11/c11a0b92b4c28f2e0db489f430142653.jpg",
-      "videoId": "6C9NFL6j44c"
+      "videoId": "6C9NFL6j44c",
+      "coverImageUrl": "https://media.rawg.io/media/games/c11/c11a0b92b4c28f2e0db489f430142653.jpg"
     },
     {
       "id": "dying-light-the-beast-deluxe-edition",
       "title": "Dying Light: The Beast Deluxe Edition",
       "platform": "PS5",
       "priceArs": 41000,
-      "coverImageUrl": "https://media.rawg.io/media/games/b20/b2055f1b6d12a6342deec3565e465852.jpg",
-      "videoId": "qsqBCs7o5go"
+      "videoId": "qsqBCs7o5go",
+      "coverImageUrl": "https://media.rawg.io/media/games/b20/b2055f1b6d12a6342deec3565e465852.jpg"
     },
     {
       "id": "ea-sports-fc-27-espanol-latino",
       "title": "EA SPORTS FC 27 ESPAÑOL LATINO",
       "platform": "PS4/PS5",
       "priceArs": 49000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/d9b/d9b0ef34a249647310c5bc7577ce68e3.jpg",
-      "videoId": "zEcmpr1Ssr8"
+      "videoId": "zEcmpr1Ssr8",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/d9b/d9b0ef34a249647310c5bc7577ce68e3.jpg"
     },
     {
       "id": "ea-sports-pga-tour-deluxe-edition",
       "title": "EA SPORTS PGA TOUR Deluxe Edition",
       "platform": "PS5",
       "priceArs": 12000,
-      "coverImageUrl": "https://media.rawg.io/media/games/aa9/aa97374fecd55a2957da6843140227b1.jpg",
-      "videoId": "LmG2A_mfTxA"
+      "videoId": "LmG2A_mfTxA",
+      "coverImageUrl": "https://media.rawg.io/media/games/aa9/aa97374fecd55a2957da6843140227b1.jpg"
     },
     {
       "id": "fallout-4-game-of-the-year-edition-subtitulado",
       "title": "Fallout 4: Game of the Year Edition SUBTITULADO",
       "platform": "PS4/PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/d82/d82990b9c67ba0d2d09d4e6fa88885a7.jpg",
-      "videoId": "WbVfMVBTR7I"
+      "videoId": "WbVfMVBTR7I",
+      "coverImageUrl": "https://media.rawg.io/media/games/d82/d82990b9c67ba0d2d09d4e6fa88885a7.jpg"
     },
     {
       "id": "far-cry-4-far-cry-primal-bundle",
       "title": "FAR CRY 4 + FAR CRY PRIMAL BUNDLE",
       "platform": "PS4/PS5",
       "priceArs": 16500,
-      "coverImageUrl": "https://media.rawg.io/media/games/2ee/2eef5ed5e82c28d1299ecc2a0e60f2cb.jpg",
-      "videoId": "GfPRO2J4Gmk"
+      "videoId": "GfPRO2J4Gmk",
+      "coverImageUrl": "https://media.rawg.io/media/games/2ee/2eef5ed5e82c28d1299ecc2a0e60f2cb.jpg"
     },
     {
       "id": "far-cry-anthology-bundle",
       "title": "FAR CRY ANTHOLOGY BUNDLE",
       "platform": "PS4/PS5",
       "priceArs": 44000,
-      "coverImageUrl": "https://media.rawg.io/media/games/2ee/2eef5ed5e82c28d1299ecc2a0e60f2cb.jpg",
-      "videoId": "VcIinHyFTzk"
+      "videoId": "VcIinHyFTzk",
+      "coverImageUrl": "https://media.rawg.io/media/games/2ee/2eef5ed5e82c28d1299ecc2a0e60f2cb.jpg"
     },
     {
       "id": "fatal-frame-ii-crimson-butterfly-remake",
       "title": "FATAL FRAME II: Crimson Butterfly REMAKE",
       "platform": "PS5",
       "priceArs": 35500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/78d/78d5b7d94ade9903af80ba870d22cae9.jpg",
-      "videoId": "NS_7VOIciVE"
+      "videoId": "NS_7VOIciVE",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/78d/78d5b7d94ade9903af80ba870d22cae9.jpg"
     },
     {
       "id": "fatal-frame-maiden-of-black-water",
       "title": "FATAL FRAME: Maiden of Black Water",
       "platform": "PS4/PS5",
       "priceArs": 30000,
-      "coverImageUrl": "https://media.rawg.io/media/games/667/6670f21cfd8e641a7b73aa412e0da71e.jpg",
-      "videoId": "Iqk_krIaAog"
+      "videoId": "Iqk_krIaAog",
+      "coverImageUrl": "https://media.rawg.io/media/games/667/6670f21cfd8e641a7b73aa412e0da71e.jpg"
     },
     {
       "id": "fatal-frame-mask-of-the-lunar-eclipse",
       "title": "FATAL FRAME: Mask of the Lunar Eclipse",
       "platform": "PS4/PS5",
       "priceArs": 35500,
-      "coverImageUrl": "https://media.rawg.io/media/games/1d0/1d0f0a5f71cdd36695acd6bbeadc28f9.jpg",
-      "videoId": "zDHeaKGOnWg"
+      "videoId": "zDHeaKGOnWg",
+      "coverImageUrl": "https://media.rawg.io/media/games/1d0/1d0f0a5f71cdd36695acd6bbeadc28f9.jpg"
     },
     {
       "id": "final-fantasy-type-0-hd",
       "title": "FINAL FANTASY TYPE-0 HD",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/d02/d02c886eb3b04a18bebe4bc4f085053a.jpg",
-      "videoId": "qHyvQwv_f9w"
+      "videoId": "qHyvQwv_f9w",
+      "coverImageUrl": "https://media.rawg.io/media/games/d02/d02c886eb3b04a18bebe4bc4f085053a.jpg"
     },
     {
       "id": "final-fantasy-vii-rebirth",
       "title": "FINAL FANTASY VII REBIRTH",
       "platform": "PS5",
       "priceArs": 11000,
-      "coverImageUrl": "https://media.rawg.io/media/games/511/511995d5dfcf18965dbb354d2ba9e176.jpg",
-      "videoId": "jBr_85S0BHo"
+      "videoId": "jBr_85S0BHo",
+      "coverImageUrl": "https://media.rawg.io/media/games/511/511995d5dfcf18965dbb354d2ba9e176.jpg"
     },
     {
       "id": "final-fantasy-xv-royal-edition",
       "title": "FINAL FANTASY XV ROYAL EDITION",
       "platform": "PS4/PS5",
       "priceArs": 14500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/31a/31a8260a90def79b43dd68c20d4e2af5.jpeg",
-      "videoId": "lPHypsuXNKs"
+      "videoId": "lPHypsuXNKs",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/31a/31a8260a90def79b43dd68c20d4e2af5.jpeg"
     },
     {
       "id": "final-fantasy-xvi-complete-edition",
       "title": "FINAL FANTASY XVI COMPLETE EDITION",
       "platform": "PS5",
       "priceArs": 33500,
-      "coverImageUrl": "https://media.rawg.io/media/games/22e/22e68bb62b3013283972cecf98ed51dc.jpg",
-      "videoId": "we_GPkCW9Y4"
+      "videoId": "we_GPkCW9Y4",
+      "coverImageUrl": "https://media.rawg.io/media/games/22e/22e68bb62b3013283972cecf98ed51dc.jpg"
     },
     {
       "id": "forza-horizon-5-deluxe-edition",
       "title": "Forza Horizon 5 Deluxe Edition",
       "platform": "PS5",
       "priceArs": 38000,
-      "coverImageUrl": "https://media.rawg.io/media/games/082/082365507ff04d456c700157072d35db.jpg",
-      "videoId": "W-SpP-Z0Uu8"
+      "videoId": "W-SpP-Z0Uu8",
+      "coverImageUrl": "https://media.rawg.io/media/games/082/082365507ff04d456c700157072d35db.jpg"
     },
     {
       "id": "gotham-knights-deluxe",
       "title": "Gotham Knights: Deluxe",
       "platform": "PS5",
       "priceArs": 12500,
-      "coverImageUrl": "https://media.rawg.io/media/games/067/067480b8c161115c90e60fd120b1570e.jpg",
-      "videoId": "kN8Q_BOfKPA"
+      "videoId": "kN8Q_BOfKPA",
+      "coverImageUrl": "https://media.rawg.io/media/games/067/067480b8c161115c90e60fd120b1570e.jpg"
     },
     {
       "id": "grand-theft-auto-v",
       "title": "Grand Theft Auto V",
       "platform": "PS4/PS5",
       "priceArs": 24500,
-      "coverImageUrl": "https://media.rawg.io/media/games/20a/20aa03a10cda45239fe22d035c0ebe64.jpg",
-      "videoId": "P20ASB1MdnI"
+      "videoId": "P20ASB1MdnI",
+      "coverImageUrl": "https://media.rawg.io/media/games/20a/20aa03a10cda45239fe22d035c0ebe64.jpg"
     },
     {
       "id": "gta-6-standard",
       "title": "Grand Theft Auto VI - Standard Edition",
       "platform": "PS5",
-      "description": "Consultar stock",
+      "hidePrice": true,
       "priceArs": 90000,
       "videoId": "tJbzMqJGH4k",
       "coverImageUrl": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg"
@@ -627,7 +627,7 @@
       "id": "gta-6-ultimate",
       "title": "Grand Theft Auto VI - Ultimate Edition",
       "platform": "PS5",
-      "description": "Consultar stock",
+      "hidePrice": true,
       "priceArs": 106500,
       "videoId": "VQRLujxTm3c",
       "coverImageUrl": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg"
@@ -637,984 +637,984 @@
       "title": "Green Hell",
       "platform": "PS4/PS5",
       "priceArs": 9500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/afa/afafe78f1c6356cc423b1ec9a68f9c7d.jpg",
-      "videoId": "fvXKRzTf_V4"
+      "videoId": "fvXKRzTf_V4",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/afa/afafe78f1c6356cc423b1ec9a68f9c7d.jpg"
     },
     {
       "id": "hello-neighbor-2",
       "title": "Hello Neighbor 2",
       "platform": "PS4/PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/d32/d32160f66590e4507e63d7ea672c5084.jpg",
-      "videoId": "_ouO6zcnUa8"
+      "videoId": "_ouO6zcnUa8",
+      "coverImageUrl": "https://media.rawg.io/media/games/d32/d32160f66590e4507e63d7ea672c5084.jpg"
     },
     {
       "id": "hitman-hd-enhanced-collection",
       "title": "Hitman HD Enhanced Collection",
       "platform": "PS4/PS5",
       "priceArs": 16000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/27a/27ade4e1a9771872788e8b855c0678a0.jpg",
-      "videoId": "hYxQ0Xc_2rw"
+      "videoId": "hYxQ0Xc_2rw",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/27a/27ade4e1a9771872788e8b855c0678a0.jpg"
     },
     {
       "id": "hitman-world-of-assassination-part-one",
       "title": "HITMAN World of Assassination Part One",
       "platform": "PS4/PS5",
       "priceArs": 6000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/ba0/ba0613f821b65864ecfd0371c6445976.jpg",
-      "videoId": "Z9Q4wAvWBAg"
+      "videoId": "Z9Q4wAvWBAg",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/ba0/ba0613f821b65864ecfd0371c6445976.jpg"
     },
     {
       "id": "hogwarts-legacy-digital-deluxe-edition-espanol-latino",
       "title": "Hogwarts Legacy: Digital Deluxe Edition ESPAÑOL LATINO",
       "platform": "PS4/PS5",
       "priceArs": 11500,
-      "coverImageUrl": "https://media.rawg.io/media/games/044/044b2ee023930ca138deda151f40c18c.jpg",
-      "videoId": "S6GTl_vPRvU"
+      "videoId": "S6GTl_vPRvU",
+      "coverImageUrl": "https://media.rawg.io/media/games/044/044b2ee023930ca138deda151f40c18c.jpg"
     },
     {
       "id": "hunting-simulator-2",
       "title": "Hunting Simulator 2",
       "platform": "PS4",
       "priceArs": 7000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/236/236a2ae5c11094bb12d0002a0f1a37b6.jpg",
-      "videoId": "XyYGggUEUj0"
+      "videoId": "XyYGggUEUj0",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/236/236a2ae5c11094bb12d0002a0f1a37b6.jpg"
     },
     {
       "id": "injustice-2-legendary-edition-espanol-latino",
       "title": "Injustice 2 - Legendary Edition ESPAÑOL LATINO",
       "platform": "PS4/PS5",
       "priceArs": 10500,
-      "coverImageUrl": "https://media.rawg.io/media/games/e42/e428e70c97064037326d7863a43a0454.jpg",
-      "videoId": "AAxHi7izdHg"
+      "videoId": "AAxHi7izdHg",
+      "coverImageUrl": "https://media.rawg.io/media/games/e42/e428e70c97064037326d7863a43a0454.jpg"
     },
     {
       "id": "jojo-s-bizarre-adventure-all-star-battle-r",
       "title": "JoJo's Bizarre Adventure: All-Star Battle R",
       "platform": "PS4/PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/6f3/6f34131554c961f0ff37ed476e939252.jpg",
-      "videoId": "wTBZRw_h5XE"
+      "videoId": "wTBZRw_h5XE",
+      "coverImageUrl": "https://media.rawg.io/media/games/6f3/6f34131554c961f0ff37ed476e939252.jpg"
     },
     {
       "id": "jojo-s-bizarre-adventure-all-star-battle-r-ultimate-edition",
       "title": "JoJo's Bizarre Adventure: All-Star Battle R Ultimate Edition",
       "platform": "PS4/PS5",
       "priceArs": 35500,
-      "coverImageUrl": "https://media.rawg.io/media/games/6f3/6f34131554c961f0ff37ed476e939252.jpg",
-      "videoId": "Wo1kFFky0OU"
+      "videoId": "Wo1kFFky0OU",
+      "coverImageUrl": "https://media.rawg.io/media/games/6f3/6f34131554c961f0ff37ed476e939252.jpg"
     },
     {
       "id": "jujutsu-kaisen-cursed-clash",
       "title": "Jujutsu Kaisen Cursed Clash",
       "platform": "PS4/PS5",
       "priceArs": 19000,
-      "coverImageUrl": "https://media.rawg.io/media/games/c40/c404b5afe4c30d0554fb142ba3a9582c.jpeg",
-      "videoId": "pSKK1Mm7qmE"
+      "videoId": "pSKK1Mm7qmE",
+      "coverImageUrl": "https://media.rawg.io/media/games/c40/c404b5afe4c30d0554fb142ba3a9582c.jpeg"
     },
     {
       "id": "just-cause-3",
       "title": "Just Cause 3",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/games/5bb/5bb55ccb8205aadbb6a144cf6d8963f1.jpg",
-      "videoId": "RRBA6Vo_srk"
+      "videoId": "RRBA6Vo_srk",
+      "coverImageUrl": "https://media.rawg.io/media/games/5bb/5bb55ccb8205aadbb6a144cf6d8963f1.jpg"
     },
     {
       "id": "just-cause-4-gold-edition",
       "title": "Just Cause 4 - Gold Edition",
       "platform": "PS4/PS5",
       "priceArs": 12500,
-      "coverImageUrl": "https://media.rawg.io/media/games/02a/02a7f96f5a1156642bc0f827fd1b63f0.jpg",
-      "videoId": "4Vq7V3wuyg4"
+      "videoId": "4Vq7V3wuyg4",
+      "coverImageUrl": "https://media.rawg.io/media/games/02a/02a7f96f5a1156642bc0f827fd1b63f0.jpg"
     },
     {
       "id": "just-cause-4-reloaded",
       "title": "Just Cause 4: Reloaded",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/90d/90dff81acf29733d413a4de86c19929f.jpg",
-      "videoId": "kZvmLpgxhCM"
+      "videoId": "kZvmLpgxhCM",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/90d/90dff81acf29733d413a4de86c19929f.jpg"
     },
     {
       "id": "lego-dc-super-villains",
       "title": "LEGO DC Super-Villains",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/28e/28e01713d78cd41d84a90e61d12aa00b.jpg",
-      "videoId": "UOqYaUQxZIQ"
+      "videoId": "UOqYaUQxZIQ",
+      "coverImageUrl": "https://media.rawg.io/media/games/28e/28e01713d78cd41d84a90e61d12aa00b.jpg"
     },
     {
       "id": "lego-marvel-super-heroes",
       "title": "LEGO Marvel Super Heroes",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/games/a87/a8743bdee8627c55bb9f2f01b9136ac1.jpg",
-      "videoId": "AcWXaVjq6ro"
+      "videoId": "AcWXaVjq6ro",
+      "coverImageUrl": "https://media.rawg.io/media/games/a87/a8743bdee8627c55bb9f2f01b9136ac1.jpg"
     },
     {
       "id": "lego-marvel-super-heroes-2",
       "title": "LEGO Marvel Super Heroes 2",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/8e6/8e6f45ae541c5016e270e132d223ffe2.jpg",
-      "videoId": "h5hUdiaRBsU"
+      "videoId": "h5hUdiaRBsU",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/8e6/8e6f45ae541c5016e270e132d223ffe2.jpg"
     },
     {
       "id": "lego-ninjago-la-pelicula-video-game",
       "title": "LEGO NINJAGO La Película: Video Game",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/games/f60/f607e3212c540e3d25c2418c2edb6306.jpg",
-      "videoId": "l33IYMlyOOA"
+      "videoId": "l33IYMlyOOA",
+      "coverImageUrl": "https://media.rawg.io/media/games/f60/f607e3212c540e3d25c2418c2edb6306.jpg"
     },
     {
       "id": "lego-star-wars-the-force-awakens-deluxe-edition",
       "title": "LEGO Star Wars: The Force Awakens Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/52c/52ce473a52dea733e831e1aeacce2d89.jpg",
-      "videoId": "5FZficSh-s8"
+      "videoId": "5FZficSh-s8",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/52c/52ce473a52dea733e831e1aeacce2d89.jpg"
     },
     {
       "id": "lego-star-wars-the-skywalker-saga-deluxe-edition",
       "title": "LEGO Star Wars: The Skywalker Saga Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 10000,
-      "coverImageUrl": "https://media.rawg.io/media/games/292/2926f9fb089ab91a0dac754193b325e5.jpg",
-      "videoId": "Lt0XCuvBH4Q"
+      "videoId": "Lt0XCuvBH4Q",
+      "coverImageUrl": "https://media.rawg.io/media/games/292/2926f9fb089ab91a0dac754193b325e5.jpg"
     },
     {
       "id": "lego-the-incredibles",
       "title": "LEGO The Incredibles",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/f2d/f2dba64bcb56a6074f7d89b981c62071.jpg",
-      "videoId": "S97Rpv24Y7o"
+      "videoId": "S97Rpv24Y7o",
+      "coverImageUrl": "https://media.rawg.io/media/games/f2d/f2dba64bcb56a6074f7d89b981c62071.jpg"
     },
     {
       "id": "lies-of-p-overture-bundle",
       "title": "Lies of P: Overture Bundle",
       "platform": "PS4/PS5",
       "priceArs": 68500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/8b3/8b3000e4e5320957018b52cd7a6e960e.jpg",
-      "videoId": "b-pBtuYX6zc"
+      "videoId": "b-pBtuYX6zc",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/8b3/8b3000e4e5320957018b52cd7a6e960e.jpg"
     },
     {
       "id": "life-is-strange-2-temporada-completa",
       "title": "Life is Strange 2 - Temporada completa",
       "platform": "PS4/PS5",
       "priceArs": 5000,
-      "coverImageUrl": "https://media.rawg.io/media/games/883/883bc3050f9a4115d1968ece56bddfc2.jpg",
-      "videoId": "Z2nt8vy0GZU"
+      "videoId": "Z2nt8vy0GZU",
+      "coverImageUrl": "https://media.rawg.io/media/games/883/883bc3050f9a4115d1968ece56bddfc2.jpg"
     },
     {
       "id": "like-a-dragon-gaiden-the-man-who-erased-his-name-deluxe-edition",
       "title": "Like a Dragon Gaiden: The Man Who Erased His Name Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 15000,
-      "coverImageUrl": "https://media.rawg.io/media/games/0c1/0c10aa5a41d64c0bb6ca9fe30173488d.jpg",
-      "videoId": "e6kBGscgkZA"
+      "videoId": "e6kBGscgkZA",
+      "coverImageUrl": "https://media.rawg.io/media/games/0c1/0c10aa5a41d64c0bb6ca9fe30173488d.jpg"
     },
     {
       "id": "like-a-dragon-infinite-wealth-deluxe-edition",
       "title": "Like a Dragon: Infinite Wealth Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 27000,
-      "coverImageUrl": "https://media.rawg.io/media/games/f9d/f9d124268f23a61fa3aa71ecefb30cc4.jpg",
-      "videoId": "MWv6wlzWiQo"
+      "videoId": "MWv6wlzWiQo",
+      "coverImageUrl": "https://media.rawg.io/media/games/f9d/f9d124268f23a61fa3aa71ecefb30cc4.jpg"
     },
     {
       "id": "little-nightmares-enhanced-edition",
       "title": "Little Nightmares Enhanced Edition",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/d32/d329b98212a68eb99611e477cd9efc56.jpg",
-      "videoId": "82YEVtcsOOM"
+      "videoId": "82YEVtcsOOM",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/d32/d329b98212a68eb99611e477cd9efc56.jpg"
     },
     {
       "id": "lords-of-the-fallen-deluxe-edition",
       "title": "Lords of the Fallen Deluxe Edition",
       "platform": "PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/12c/12c2fd04262732cb5e2e6ff378e1cc2d.jpg",
-      "videoId": "uw_Lskv6ZjQ"
+      "videoId": "uw_Lskv6ZjQ",
+      "coverImageUrl": "https://media.rawg.io/media/games/12c/12c2fd04262732cb5e2e6ff378e1cc2d.jpg"
     },
     {
       "id": "lost-judgment-digital-deluxe-edition",
       "title": "Lost Judgment Digital Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/games/186/1864ee956f171b4c3d5791b82c15df2f.jpg",
-      "videoId": "3wZZmmITJsk"
+      "videoId": "3wZZmmITJsk",
+      "coverImageUrl": "https://media.rawg.io/media/games/186/1864ee956f171b4c3d5791b82c15df2f.jpg"
     },
     {
       "id": "mafia-ii-definitive-edition",
       "title": "Mafia II: Definitive Edition",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/9e5/9e5b274c7e3aa5e30beba31b834b0e7e.jpg",
-      "videoId": "wHoqwphzhzc"
+      "videoId": "wHoqwphzhzc",
+      "coverImageUrl": "https://media.rawg.io/media/games/9e5/9e5b274c7e3aa5e30beba31b834b0e7e.jpg"
     },
     {
       "id": "mafia-iii-definitive-edition",
       "title": "Mafia III: Definitive Edition",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/a34/a348e613424260bc7e034fb6031c762e.jpg",
-      "videoId": "kmKOLvnullE"
+      "videoId": "kmKOLvnullE",
+      "coverImageUrl": "https://media.rawg.io/media/games/a34/a348e613424260bc7e034fb6031c762e.jpg"
     },
     {
       "id": "mafia-trilogy",
       "title": "Mafia: Trilogy",
       "platform": "PS4/PS5",
       "priceArs": 16000,
-      "coverImageUrl": "https://media.rawg.io/media/games/432/432578df07852491ed849b998ef45af3.jpg",
-      "videoId": "BtO5UTZ0EH8"
+      "videoId": "BtO5UTZ0EH8",
+      "coverImageUrl": "https://media.rawg.io/media/games/432/432578df07852491ed849b998ef45af3.jpg"
     },
     {
       "id": "maneater-apex-edition",
       "title": "Maneater Apex Edition",
       "platform": "PS4/PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/737/737ea5662211d2e0bbd6f5989189e4f1.jpg",
-      "videoId": "mg4Phb2Aulg"
+      "videoId": "mg4Phb2Aulg",
+      "coverImageUrl": "https://media.rawg.io/media/games/737/737ea5662211d2e0bbd6f5989189e4f1.jpg"
     },
     {
       "id": "mass-effect-andromeda-deluxe-recruit-edition",
       "title": "Mass Effect: Andromeda – Deluxe Recruit Edition",
       "platform": "PS4/PS5",
       "priceArs": 11500,
-      "coverImageUrl": "https://media.rawg.io/media/games/a3a/a3a13c2a388a44a28401e8bd705eec77.jpg",
-      "videoId": "NOIzH6UcoW4"
+      "videoId": "NOIzH6UcoW4",
+      "coverImageUrl": "https://media.rawg.io/media/games/a3a/a3a13c2a388a44a28401e8bd705eec77.jpg"
     },
     {
       "id": "middle-earth-shadow-of-mordor-game-of-the-year-edition",
       "title": "Middle-earth: Shadow of Mordor-Game of the Year Edition",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/games/d1a/d1a2e99ade53494c6330a0ed945fe823.jpg",
-      "videoId": "BWkKx0GLa5Q"
+      "videoId": "BWkKx0GLa5Q",
+      "coverImageUrl": "https://media.rawg.io/media/games/d1a/d1a2e99ade53494c6330a0ed945fe823.jpg"
     },
     {
       "id": "middle-earth-shadow-of-war-definitive-edition",
       "title": "Middle-earth: Shadow of War Definitive Edition",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/21a/21ad672cedee9b4378abb6c2d2e626ee.jpg",
-      "videoId": "JT_TODQmkWA"
+      "videoId": "JT_TODQmkWA",
+      "coverImageUrl": "https://media.rawg.io/media/games/21a/21ad672cedee9b4378abb6c2d2e626ee.jpg"
     },
     {
       "id": "mlb-the-show-26",
       "title": "MLB The Show 26",
       "platform": "PS5",
       "priceArs": 24500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/e19/e19bb1947c1cb1491b8de8d72eb164f8.jpg",
-      "videoId": "V1Gfv157EtE"
+      "videoId": "V1Gfv157EtE",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/e19/e19bb1947c1cb1491b8de8d72eb164f8.jpg"
     },
     {
       "id": "monster-energy-supercross-the-official-videogame-5",
       "title": "Monster Energy Supercross - The Official Videogame 5",
       "platform": "PS4/PS5",
       "priceArs": 7000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/bff/bffd5b214ffdc0e4db2a7d905d85142c.jpg",
-      "videoId": "dKmRWw3sxcA"
+      "videoId": "dKmRWw3sxcA",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/bff/bffd5b214ffdc0e4db2a7d905d85142c.jpg"
     },
     {
       "id": "monster-energy-supercross-the-official-videogame-6",
       "title": "Monster Energy Supercross - The Official Videogame 6",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/ebf/ebfcb882fa87701abb580a22a1be9704.jpg",
-      "videoId": "msbb-Q4-C98"
+      "videoId": "msbb-Q4-C98",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/ebf/ebfcb882fa87701abb580a22a1be9704.jpg"
     },
     {
       "id": "monster-energy-supercross-5-special-edition",
       "title": "Monster Energy Supercross 5 - Special Edition",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/0b0/0b0611eb331285aafb05779d9f76d0b8.jpg",
-      "videoId": "MP-QqXaKO40"
+      "videoId": "MP-QqXaKO40",
+      "coverImageUrl": "https://media.rawg.io/media/games/0b0/0b0611eb331285aafb05779d9f76d0b8.jpg"
     },
     {
       "id": "mortal-kombat-1-definitive-edition-espanol-latino",
       "title": "Mortal Kombat 1: Definitive Edition ESPAÑOL LATINO",
       "platform": "PS5",
       "priceArs": 22000,
-      "coverImageUrl": "https://media.rawg.io/media/games/155/155087d7b9c1225cda0ab9e586b6374d.jpg",
-      "videoId": "WdyqOCP9Qng"
+      "videoId": "WdyqOCP9Qng",
+      "coverImageUrl": "https://media.rawg.io/media/games/155/155087d7b9c1225cda0ab9e586b6374d.jpg"
     },
     {
       "id": "mortal-kombat-11-ultimate-injustice-2-leg-edition-bundle-espanol-latino",
       "title": "Mortal Kombat 11 Ultimate + Injustice 2 Leg. Edition Bundle ESPAÑOL LATINO",
       "platform": "PS4/PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/a1c/a1c2aeb81916f5a84aa5dbcb9539fbbf.jpg",
-      "videoId": "jqCUslyjOhY"
+      "videoId": "jqCUslyjOhY",
+      "coverImageUrl": "https://media.rawg.io/media/games/a1c/a1c2aeb81916f5a84aa5dbcb9539fbbf.jpg"
     },
     {
       "id": "mortal-kombat-11-ultimate-espanol-latino",
       "title": "Mortal Kombat 11 Ultimate ESPAÑOL LATINO",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/eb5/eb514db62d397c64288160d5bd8fd67a.jpg",
-      "videoId": "xbmhiO7eLjA"
+      "videoId": "xbmhiO7eLjA",
+      "coverImageUrl": "https://media.rawg.io/media/games/eb5/eb514db62d397c64288160d5bd8fd67a.jpg"
     },
     {
       "id": "mortal-kombat-legacy-kollection",
       "title": "Mortal Kombat: Legacy Kollection",
       "platform": "PS4/PS5",
       "priceArs": 24500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/977/97721c187d0b3ad55b5f3e876a9fff2a.jpg",
-      "videoId": "st7exi9Oo8U"
+      "videoId": "st7exi9Oo8U",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/977/97721c187d0b3ad55b5f3e876a9fff2a.jpg"
     },
     {
       "id": "motogp22",
       "title": "MotoGP22",
       "platform": "PS4/PS5",
       "priceArs": 7500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/098/0980ef4a7af2c3cc368ae9bfad3fc112.jpg",
-      "videoId": "aMrTwlibXdE"
+      "videoId": "aMrTwlibXdE",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/098/0980ef4a7af2c3cc368ae9bfad3fc112.jpg"
     },
     {
       "id": "motogp25",
       "title": "MotoGP25",
       "platform": "PS4",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/098/0980ef4a7af2c3cc368ae9bfad3fc112.jpg",
-      "videoId": "99cPyVWffv8"
+      "videoId": "99cPyVWffv8",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/098/0980ef4a7af2c3cc368ae9bfad3fc112.jpg"
     },
     {
       "id": "motogp25-1",
       "title": "MotoGP25",
       "platform": "PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/098/0980ef4a7af2c3cc368ae9bfad3fc112.jpg",
-      "videoId": "99cPyVWffv8"
+      "videoId": "99cPyVWffv8",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/098/0980ef4a7af2c3cc368ae9bfad3fc112.jpg"
     },
     {
       "id": "mxgp-2020-the-official-motocross-videogame",
       "title": "MXGP 2020 - The Official Motocross Videogame",
       "platform": "PS4",
       "priceArs": 6000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/eb9/eb9b63617b2c423a1096a06415c57a6f.jpg",
-      "videoId": "kIQvv0PNOs8"
+      "videoId": "kIQvv0PNOs8",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/eb9/eb9b63617b2c423a1096a06415c57a6f.jpg"
     },
     {
       "id": "mxgp-2020-the-official-motocross-videogame-1",
       "title": "MXGP 2020 - The Official Motocross Videogame",
       "platform": "PS5",
       "priceArs": 6000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/eb9/eb9b63617b2c423a1096a06415c57a6f.jpg",
-      "videoId": "kIQvv0PNOs8"
+      "videoId": "kIQvv0PNOs8",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/eb9/eb9b63617b2c423a1096a06415c57a6f.jpg"
     },
     {
       "id": "mxgp-26-the-official-game",
       "title": "MXGP 26 - The Official Game",
       "platform": "PS5",
       "priceArs": 49000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/1c9/1c9d380cfc8a061a9799c4cdf626f93e.jpg",
-      "videoId": "gXnWAOR3HPQ"
+      "videoId": "gXnWAOR3HPQ",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/1c9/1c9d380cfc8a061a9799c4cdf626f93e.jpg"
     },
     {
       "id": "my-hero-academia-all-s-justice",
       "title": "MY HERO ACADEMIA: All’s Justice",
       "platform": "PS5",
       "priceArs": 35500,
-      "coverImageUrl": "https://media.rawg.io/media/games/d3b/d3bf5fdcc86ed61032d90022b2c13196.jpg",
-      "videoId": "lACbGaeMH3I"
+      "videoId": "lACbGaeMH3I",
+      "coverImageUrl": "https://media.rawg.io/media/games/d3b/d3bf5fdcc86ed61032d90022b2c13196.jpg"
     },
     {
       "id": "naruto-shippuden-ultimate-ninja-storm-4-espanol-latino",
       "title": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 ESPAÑOL LATINO",
       "platform": "PS4/PS5",
       "priceArs": 11500,
-      "coverImageUrl": "https://media.rawg.io/media/games/b1f/b1f0b19226228555d8b93b2f42b22349.jpg",
-      "videoId": "kIqLJWikcvo"
+      "videoId": "kIqLJWikcvo",
+      "coverImageUrl": "https://media.rawg.io/media/games/b1f/b1f0b19226228555d8b93b2f42b22349.jpg"
     },
     {
       "id": "nascar-25",
       "title": "NASCAR 25",
       "platform": "PS5",
       "priceArs": 24500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/9bf/9bfff6dd07dc0e3b6877cba7c8cf9308.jpg",
-      "videoId": "CEIYrJoXBf0"
+      "videoId": "CEIYrJoXBf0",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/9bf/9bfff6dd07dc0e3b6877cba7c8cf9308.jpg"
     },
     {
       "id": "need-for-speed-deluxe-edition",
       "title": "Need for Speed Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 11000,
-      "coverImageUrl": "https://media.rawg.io/media/games/19a/19a512a8c1293c22894b7364e1405ec1.jpg",
-      "videoId": "2FhCCBXhNr4"
+      "videoId": "2FhCCBXhNr4",
+      "coverImageUrl": "https://media.rawg.io/media/games/19a/19a512a8c1293c22894b7364e1405ec1.jpg"
     },
     {
       "id": "need-for-speed-heat",
       "title": "Need for Speed Heat",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/370/3703c683968a54f09630dcf03366ea35.jpg",
-      "videoId": "9ewiJJe_nYI"
+      "videoId": "9ewiJJe_nYI",
+      "coverImageUrl": "https://media.rawg.io/media/games/370/3703c683968a54f09630dcf03366ea35.jpg"
     },
     {
       "id": "need-for-speed-payback",
       "title": "Need for Speed Payback",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/a57/a57e3c73ca46cbf55b526c828e3545c0.jpg",
-      "videoId": "K-5EdHZ0hBs"
+      "videoId": "K-5EdHZ0hBs",
+      "coverImageUrl": "https://media.rawg.io/media/games/a57/a57e3c73ca46cbf55b526c828e3545c0.jpg"
     },
     {
       "id": "need-for-speed-unbound-palace-edition",
       "title": "Need for Speed Unbound Palace Edition",
       "platform": "PS5",
       "priceArs": 11500,
-      "coverImageUrl": "https://media.rawg.io/media/games/19a/19a512a8c1293c22894b7364e1405ec1.jpg",
-      "videoId": "EnE2oFZF7FE"
+      "videoId": "EnE2oFZF7FE",
+      "coverImageUrl": "https://media.rawg.io/media/games/19a/19a512a8c1293c22894b7364e1405ec1.jpg"
     },
     {
       "id": "nier-replicant",
       "title": "NieR Replicant",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/9cb/9cb2d120f04d685ac8be7aa0c1ff0d2b.jpg",
-      "videoId": "sPcf4pfTqfY"
+      "videoId": "sPcf4pfTqfY",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/9cb/9cb2d120f04d685ac8be7aa0c1ff0d2b.jpg"
     },
     {
       "id": "ninja-gaiden-4-deluxe-edition",
       "title": "Ninja Gaiden 4 Deluxe Edition",
       "platform": "PS5",
       "priceArs": 52000,
-      "coverImageUrl": "https://media.rawg.io/media/games/9e8/9e8752c9e8ee0b5030b2851558506ecb.jpg",
-      "videoId": "mopzOQ8N8E4"
+      "videoId": "mopzOQ8N8E4",
+      "coverImageUrl": "https://media.rawg.io/media/games/9e8/9e8752c9e8ee0b5030b2851558506ecb.jpg"
     },
     {
       "id": "okami-hd",
       "title": "OKAMI HD",
       "platform": "PS4/PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/a38/a3857b2445c70ac5dbe73b210a827ad8.jpg",
-      "videoId": "T4Wd_AJLjLc"
+      "videoId": "T4Wd_AJLjLc",
+      "coverImageUrl": "https://media.rawg.io/media/games/a38/a3857b2445c70ac5dbe73b210a827ad8.jpg"
     },
     {
       "id": "one-piece-world-seeker",
       "title": "ONE PIECE World Seeker",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/d5b/d5b20d49c2b0588ac9484d2c7756f846.jpg",
-      "videoId": "l0VftRDoHco"
+      "videoId": "l0VftRDoHco",
+      "coverImageUrl": "https://media.rawg.io/media/games/d5b/d5b20d49c2b0588ac9484d2c7756f846.jpg"
     },
     {
       "id": "one-piece-pirate-warriors-4",
       "title": "ONE PIECE: PIRATE WARRIORS 4",
       "platform": "PS4/PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/7a3/7a3f0042e23365c3bb4d4cf300e92d00.jpg",
-      "videoId": "Oe_vm7oCdIA"
+      "videoId": "Oe_vm7oCdIA",
+      "coverImageUrl": "https://media.rawg.io/media/games/7a3/7a3f0042e23365c3bb4d4cf300e92d00.jpg"
     },
     {
       "id": "one-piece-pirate-warriors-4-legendary-edition",
       "title": "ONE PIECE: PIRATE WARRIORS 4 Legendary Edition",
       "platform": "PS4/PS5",
       "priceArs": 52000,
-      "coverImageUrl": "https://media.rawg.io/media/games/7a3/7a3f0042e23365c3bb4d4cf300e92d00.jpg",
-      "videoId": "y15T5vCKn6Y"
+      "videoId": "y15T5vCKn6Y",
+      "coverImageUrl": "https://media.rawg.io/media/games/7a3/7a3f0042e23365c3bb4d4cf300e92d00.jpg"
     },
     {
       "id": "one-punch-man-a-hero-nobody-knows",
       "title": "ONE PUNCH MAN: A HERO NOBODY KNOWS",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/201/201012468d5d20ff06cca1007815d0e4.jpg",
-      "videoId": "fudSB6Gbq7w"
+      "videoId": "fudSB6Gbq7w",
+      "coverImageUrl": "https://media.rawg.io/media/games/201/201012468d5d20ff06cca1007815d0e4.jpg"
     },
     {
       "id": "overcooked-2-gourmet-edition",
       "title": "Overcooked! 2 - Gourmet Edition",
       "platform": "PS4/PS5",
       "priceArs": 19500,
-      "coverImageUrl": "https://media.rawg.io/media/games/270/270b412b66688081497b3d70c100b208.jpg",
-      "videoId": "K9bGzKrOjaQ"
+      "videoId": "K9bGzKrOjaQ",
+      "coverImageUrl": "https://media.rawg.io/media/games/270/270b412b66688081497b3d70c100b208.jpg"
     },
     {
       "id": "pac-man-world-2-re-pac",
       "title": "PAC-MAN WORLD 2 Re-PAC",
       "platform": "PS4/PS5",
       "priceArs": 19000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/6dc/6dc3c08cc42a0fbea8a8062900d929a6.jpg",
-      "videoId": "ANzltwRSqhc"
+      "videoId": "ANzltwRSqhc",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/6dc/6dc3c08cc42a0fbea8a8062900d929a6.jpg"
     },
     {
       "id": "persona-5-royal",
       "title": "Persona 5 Royal",
       "platform": "PS5",
       "priceArs": 22500,
-      "coverImageUrl": "https://media.rawg.io/media/games/a9c/a9c789951de65da545d51f664b4f2ce0.jpg",
-      "videoId": "_eeKWjTGfE0"
+      "videoId": "_eeKWjTGfE0",
+      "coverImageUrl": "https://media.rawg.io/media/games/a9c/a9c789951de65da545d51f664b4f2ce0.jpg"
     },
     {
       "id": "plants-vs-zombies-garden-warfare",
       "title": "Plants vs. Zombies Garden Warfare",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/9cd/9cddf72caf9ca14267121975270149dd.jpg",
-      "videoId": "OydbE1Mb7pg"
+      "videoId": "OydbE1Mb7pg",
+      "coverImageUrl": "https://media.rawg.io/media/games/9cd/9cddf72caf9ca14267121975270149dd.jpg"
     },
     {
       "id": "plants-vs-zombies-battle-for-neighborville",
       "title": "Plants vs. Zombies: Battle for Neighborville",
       "platform": "PS4/PS5",
       "priceArs": 11500,
-      "coverImageUrl": "https://media.rawg.io/media/games/621/6217d52e35fe5137b3746367827e80e0.jpg",
-      "videoId": "RwYjx4VPzx0"
+      "videoId": "RwYjx4VPzx0",
+      "coverImageUrl": "https://media.rawg.io/media/games/621/6217d52e35fe5137b3746367827e80e0.jpg"
     },
     {
       "id": "prey-digital-deluxe-edition",
       "title": "Prey: Digital Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 11500,
-      "coverImageUrl": "https://media.rawg.io/media/games/e6d/e6de699bd788497f4b52e2f41f9698f2.jpg",
-      "videoId": "LNHZ9WAertc"
+      "videoId": "LNHZ9WAertc",
+      "coverImageUrl": "https://media.rawg.io/media/games/e6d/e6de699bd788497f4b52e2f41f9698f2.jpg"
     },
     {
       "id": "prince-of-persia-the-lost-crown",
       "title": "Prince of Persia The Lost Crown",
       "platform": "PS4/PS5",
       "priceArs": 16000,
-      "coverImageUrl": "https://media.rawg.io/media/games/cca/ccaa933775fe1ffcebe40a01f52545db.jpg",
-      "videoId": "1utOM2wGLCc"
+      "videoId": "1utOM2wGLCc",
+      "coverImageUrl": "https://media.rawg.io/media/games/cca/ccaa933775fe1ffcebe40a01f52545db.jpg"
     },
     {
       "id": "red-dead-redemption-red-dead-redemption-2-bundle",
       "title": "Red Dead Redemption & Red Dead Redemption 2 Bundle",
       "platform": "PS4/PS5",
       "priceArs": 41000,
-      "coverImageUrl": "https://media.rawg.io/media/games/632/63248c06f2dbf7362ed7add26603d40f.jpg",
-      "videoId": "JR6Od0vwwCY"
+      "videoId": "JR6Od0vwwCY",
+      "coverImageUrl": "https://media.rawg.io/media/games/632/63248c06f2dbf7362ed7add26603d40f.jpg"
     },
     {
       "id": "red-dead-redemption-2-ultimate-edition",
       "title": "Red Dead Redemption 2: Ultimate Edition",
       "platform": "PS4/PS5",
       "priceArs": 24500,
-      "coverImageUrl": "https://media.rawg.io/media/games/511/5118aff5091cb3efec399c808f8c598f.jpg",
-      "videoId": "Dw_oH5oiUSE"
+      "videoId": "Dw_oH5oiUSE",
+      "coverImageUrl": "https://media.rawg.io/media/games/511/5118aff5091cb3efec399c808f8c598f.jpg"
     },
     {
       "id": "ride-5",
       "title": "RIDE 5",
       "platform": "PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/c7b/c7b9ebf9627512837064a5781552f756.jpg",
-      "videoId": "zbZAUx4JpHo"
+      "videoId": "zbZAUx4JpHo",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/c7b/c7b9ebf9627512837064a5781552f756.jpg"
     },
     {
       "id": "ride-5-special-edition",
       "title": "RIDE 5 - Special Edition",
       "platform": "PS4/PS5",
       "priceArs": 20000,
-      "coverImageUrl": "https://media.rawg.io/media/games/798/7985b75a0f4b081e6d87f9982a5b49f6.jpg",
-      "videoId": "rvMhcNHhzFM"
+      "videoId": "rvMhcNHhzFM",
+      "coverImageUrl": "https://media.rawg.io/media/games/798/7985b75a0f4b081e6d87f9982a5b49f6.jpg"
     },
     {
       "id": "robocop-rogue-city-alex-murphy-edition",
       "title": "RoboCop: Rogue City - Alex Murphy Edition",
       "platform": "PS5",
       "priceArs": 12500,
-      "coverImageUrl": "https://media.rawg.io/media/games/2ae/2ae4150474a27f90595c9092917ab2d3.jpg",
-      "videoId": "zoeMhqNzJeQ"
+      "videoId": "zoeMhqNzJeQ",
+      "coverImageUrl": "https://media.rawg.io/media/games/2ae/2ae4150474a27f90595c9092917ab2d3.jpg"
     },
     {
       "id": "rugby-22",
       "title": "Rugby 22",
       "platform": "PS4",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/72d/72d62edade87a4a3a07fd8affbcda629.jpg",
-      "videoId": "wJQnWf8PKno"
+      "videoId": "wJQnWf8PKno",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/72d/72d62edade87a4a3a07fd8affbcda629.jpg"
     },
     {
       "id": "rugby-22-1",
       "title": "Rugby 22",
       "platform": "PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/72d/72d62edade87a4a3a07fd8affbcda629.jpg",
-      "videoId": "wJQnWf8PKno"
+      "videoId": "wJQnWf8PKno",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/72d/72d62edade87a4a3a07fd8affbcda629.jpg"
     },
     {
       "id": "rugby-25",
       "title": "Rugby 25",
       "platform": "PS4/PS5",
       "priceArs": 24500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/985/985d1edf151cd4ae17ab3f4dfe8aaaef.jpg",
-      "videoId": "_l22T3PcbOc"
+      "videoId": "_l22T3PcbOc",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/985/985d1edf151cd4ae17ab3f4dfe8aaaef.jpg"
     },
     {
       "id": "saints-row-iv-re-elected",
       "title": "Saints Row IV Re-Elected",
       "platform": "PS4/PS5",
       "priceArs": 6000,
-      "coverImageUrl": "https://media.rawg.io/media/games/b4e/b4ec8e98127914d0a38051f641dcf2f1.jpg",
-      "videoId": "0qhFgMRlgNo"
+      "videoId": "0qhFgMRlgNo",
+      "coverImageUrl": "https://media.rawg.io/media/games/b4e/b4ec8e98127914d0a38051f641dcf2f1.jpg"
     },
     {
       "id": "samurai-shodown",
       "title": "SAMURAI SHODOWN",
       "platform": "PS4/PS5",
       "priceArs": 12500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/97c/97cd94d7d6d89a12ed562d3a4e40c4a5.jpg",
-      "videoId": "qp5TuE-gA48"
+      "videoId": "qp5TuE-gA48",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/97c/97cd94d7d6d89a12ed562d3a4e40c4a5.jpg"
     },
     {
       "id": "scott-pilgrim-vs-the-world-the-game-complete-edition",
       "title": "Scott Pilgrim vs. The World: The Game – Complete Edition",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/games/313/3131eaaea9b3e6f69763a150b5a4cdf6.jpg",
-      "videoId": "Jn6q9-gtxUQ"
+      "videoId": "Jn6q9-gtxUQ",
+      "coverImageUrl": "https://media.rawg.io/media/games/313/3131eaaea9b3e6f69763a150b5a4cdf6.jpg"
     },
     {
       "id": "sniper-elite-4",
       "title": "Sniper Elite 4",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/2fe/2feec1ba840f467a2280061b9e665c6e.jpg",
-      "videoId": "lGBRAEvXZ94"
+      "videoId": "lGBRAEvXZ94",
+      "coverImageUrl": "https://media.rawg.io/media/games/2fe/2feec1ba840f467a2280061b9e665c6e.jpg"
     },
     {
       "id": "sniper-elite-5-deluxe-edition",
       "title": "Sniper Elite 5 Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 32000,
-      "coverImageUrl": "https://media.rawg.io/media/games/3e0/3e09bb71ce82dad515df4982a2466e67.jpg",
-      "videoId": "kcQX1djYtQw"
+      "videoId": "kcQX1djYtQw",
+      "coverImageUrl": "https://media.rawg.io/media/games/3e0/3e09bb71ce82dad515df4982a2466e67.jpg"
     },
     {
       "id": "sniper-ghost-warrior-contracts-2-deluxe-arsenal-edition",
       "title": "Sniper Ghost Warrior Contracts 2 - Deluxe Arsenal Edition",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/a54/a549f520260d95fd755786786efe43b2.jpg",
-      "videoId": "CwilF2cHefA"
+      "videoId": "CwilF2cHefA",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/a54/a549f520260d95fd755786786efe43b2.jpg"
     },
     {
       "id": "sniper-ghost-warrior-contracts-2-complete-edition",
       "title": "Sniper Ghost Warrior Contracts 2 Complete Edition",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/a54/a549f520260d95fd755786786efe43b2.jpg",
-      "videoId": "CwilF2cHefA"
+      "videoId": "CwilF2cHefA",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/a54/a549f520260d95fd755786786efe43b2.jpg"
     },
     {
       "id": "sniper-ghost-warrior-contracts-full-arsenal-edition",
       "title": "Sniper Ghost Warrior Contracts Full Arsenal Edition",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/a54/a549f520260d95fd755786786efe43b2.jpg",
-      "videoId": "R6ylOO9PiIA"
+      "videoId": "R6ylOO9PiIA",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/a54/a549f520260d95fd755786786efe43b2.jpg"
     },
     {
       "id": "sonic-racing-crossworlds-digital-deluxe-edition",
       "title": "Sonic Racing: CrossWorlds Digital Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 35500,
-      "coverImageUrl": "https://media.rawg.io/media/games/8e8/8e839d5e075f0b94cd064c7d5e46f945.jpg",
-      "videoId": "MdwpXxYHyI8"
+      "videoId": "MdwpXxYHyI8",
+      "coverImageUrl": "https://media.rawg.io/media/games/8e8/8e839d5e075f0b94cd064c7d5e46f945.jpg"
     },
     {
       "id": "sonic-superstars-edicion-digital-deluxe-en-colaboracion-con-lego",
       "title": "SONIC SUPERSTARS - Edición digital Deluxe en colaboración con LEGO",
       "platform": "PS4/PS5",
       "priceArs": 26000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/0bd/0bd9417fc7bbc460e563a8525bde5bb3.jpg",
-      "videoId": "hzQsVy0Z0rg"
+      "videoId": "hzQsVy0Z0rg",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/0bd/0bd9417fc7bbc460e563a8525bde5bb3.jpg"
     },
     {
       "id": "sonic-x-shadow-generations-digital-deluxe-edition",
       "title": "SONIC X SHADOW GENERATIONS Digital Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 19000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/797/797fc5d525fd1ec461268f43aad06dfd.jpg",
-      "videoId": "ihUiNzrcG4Q"
+      "videoId": "ihUiNzrcG4Q",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/797/797fc5d525fd1ec461268f43aad06dfd.jpg"
     },
     {
       "id": "soulcalibur-deluxe-edition",
       "title": "SOULCALIBUR Ⅵ Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 18500,
-      "coverImageUrl": "https://media.rawg.io/media/games/743/7430f1846ba6ce836f169d936c89819e.jpg",
-      "videoId": "ipt2YiTpr0k"
+      "videoId": "ipt2YiTpr0k",
+      "coverImageUrl": "https://media.rawg.io/media/games/743/7430f1846ba6ce836f169d936c89819e.jpg"
     },
     {
       "id": "south-park-the-fractured-but-whole-gold-edition",
       "title": "South Park: The Fractured but Whole Gold Edition",
       "platform": "PS4/PS5",
       "priceArs": 19000,
-      "coverImageUrl": "https://media.rawg.io/media/games/63c/63cb04333dea1726e90b38dc3d10258f.jpg",
-      "videoId": "fiayfb1rrs0"
+      "videoId": "fiayfb1rrs0",
+      "coverImageUrl": "https://media.rawg.io/media/games/63c/63cb04333dea1726e90b38dc3d10258f.jpg"
     },
     {
       "id": "south-park-the-video-game-collection",
       "title": "South Park: The Video Game Collection",
       "platform": "PS4/PS5",
       "priceArs": 16000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/8d4/8d4ef8559a443efbba22005ce3956082.jpg",
-      "videoId": "rQtqDYsxMHI"
+      "videoId": "rQtqDYsxMHI",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/8d4/8d4ef8559a443efbba22005ce3956082.jpg"
     },
     {
       "id": "star-wars-battlefront-ii",
       "title": "STAR WARS Battlefront II",
       "platform": "PS4/PS5",
       "priceArs": 5000,
-      "coverImageUrl": "https://media.rawg.io/media/games/f54/f54e9fb2f4aac37810ea1a69a3e4480a.jpg",
-      "videoId": "_q51LZ2HpbE"
+      "videoId": "_q51LZ2HpbE",
+      "coverImageUrl": "https://media.rawg.io/media/games/f54/f54e9fb2f4aac37810ea1a69a3e4480a.jpg"
     },
     {
       "id": "star-wars-battlefront-ultimate-edition",
       "title": "STAR WARS Battlefront Ultimate Edition",
       "platform": "PS4/PS5",
       "priceArs": 4500,
-      "coverImageUrl": "https://media.rawg.io/media/games/bd2/bd2cc7714e0b9b1adad1ba1b2400d436.jpg",
-      "videoId": "V2xp-qtUlsQ"
+      "videoId": "V2xp-qtUlsQ",
+      "coverImageUrl": "https://media.rawg.io/media/games/bd2/bd2cc7714e0b9b1adad1ba1b2400d436.jpg"
     },
     {
       "id": "star-wars-jedi-fallen-order-deluxe-edition",
       "title": "STAR WARS Jedi: Fallen Order Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/559/559bc0768f656ad0c63c54b80a82d680.jpg",
-      "videoId": "0GLbwkfhYZk"
+      "videoId": "0GLbwkfhYZk",
+      "coverImageUrl": "https://media.rawg.io/media/games/559/559bc0768f656ad0c63c54b80a82d680.jpg"
     },
     {
       "id": "star-wars-jedi-survivor-deluxe-edition",
       "title": "STAR WARS Jedi: Survivor Deluxe Edition",
       "platform": "PS5",
       "priceArs": 30000,
-      "coverImageUrl": "https://media.rawg.io/media/games/3e4/3e43e29ae126ef951842393f5ff7f33a.jpg",
-      "videoId": "VRaobDJjiec"
+      "videoId": "VRaobDJjiec",
+      "coverImageUrl": "https://media.rawg.io/media/games/3e4/3e43e29ae126ef951842393f5ff7f33a.jpg"
     },
     {
       "id": "stranded-deep",
       "title": "Stranded Deep",
       "platform": "PS4/PS5",
       "priceArs": 11500,
-      "coverImageUrl": "https://media.rawg.io/media/games/b60/b60318b011b69252e97c11bbd194006f.jpg",
-      "videoId": "E9_iyrd8EsA"
+      "videoId": "E9_iyrd8EsA",
+      "coverImageUrl": "https://media.rawg.io/media/games/b60/b60318b011b69252e97c11bbd194006f.jpg"
     },
     {
       "id": "street-fighter-6",
       "title": "Street Fighter 6",
       "platform": "PS4/PS5",
       "priceArs": 24500,
-      "coverImageUrl": "https://media.rawg.io/media/games/ce2/ce2463db40cec363f360c29ddcc56884.jpg",
-      "videoId": "JhSqd_Hiq34"
+      "videoId": "JhSqd_Hiq34",
+      "coverImageUrl": "https://media.rawg.io/media/games/ce2/ce2463db40cec363f360c29ddcc56884.jpg"
     },
     {
       "id": "suicide-squad-kill-the-justice-league-digital-deluxe-edition-espanol-latino",
       "title": "Suicide Squad: Kill the Justice League - Digital Deluxe Edition ESPAÑOL LATINO",
       "platform": "PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/eac/eac17db790a988f47e5700d176497694.jpg",
-      "videoId": "s6vpXhpuwYE"
+      "videoId": "s6vpXhpuwYE",
+      "coverImageUrl": "https://media.rawg.io/media/games/eac/eac17db790a988f47e5700d176497694.jpg"
     },
     {
       "id": "taxi-life-a-city-driving-simulator",
       "title": "Taxi Life: A City Driving Simulator",
       "platform": "PS5",
       "priceArs": 18000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/b93/b9360910cb37a173f57b14707267946f.jpg",
-      "videoId": "z5IkDxR8kJs"
+      "videoId": "z5IkDxR8kJs",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/b93/b9360910cb37a173f57b14707267946f.jpg"
     },
     {
       "id": "tekken-8-season-2-deluxe-edition",
       "title": "TEKKEN 8 Season 2 Deluxe Edition",
       "platform": "PS5",
       "priceArs": 68500,
-      "coverImageUrl": "https://media.rawg.io/media/games/c9f/c9fbbde8236fbefa330658166eba8419.jpg",
-      "videoId": "YAUcKyhbhqY"
+      "videoId": "YAUcKyhbhqY",
+      "coverImageUrl": "https://media.rawg.io/media/games/c9f/c9fbbde8236fbefa330658166eba8419.jpg"
     },
     {
       "id": "tennis-world-tour-2-complete-edition",
       "title": "Tennis World Tour 2 - Complete Edition",
       "platform": "PS5",
       "priceArs": 11500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/66f/66fda6d07b2d9e492c240aada4a0b18b.jpg",
-      "videoId": "qVkgMagFPvQ"
+      "videoId": "qVkgMagFPvQ",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/66f/66fda6d07b2d9e492c240aada4a0b18b.jpg"
     },
     {
       "id": "tennis-world-tour-2-ace-edition",
       "title": "Tennis World Tour 2 Ace Edition",
       "platform": "PS4/PS5",
       "priceArs": 11500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/66f/66fda6d07b2d9e492c240aada4a0b18b.jpg",
-      "videoId": "qVkgMagFPvQ"
+      "videoId": "qVkgMagFPvQ",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/66f/66fda6d07b2d9e492c240aada4a0b18b.jpg"
     },
     {
       "id": "the-evil-within-subtitulado",
       "title": "The Evil Within SUBTITULADO",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/games/157/1570121f5c4d240504f1eae5c3854733.jpg",
-      "videoId": "8kHrsKTuqso"
+      "videoId": "8kHrsKTuqso",
+      "coverImageUrl": "https://media.rawg.io/media/games/157/1570121f5c4d240504f1eae5c3854733.jpg"
     },
     {
       "id": "the-lego-movie-videogame",
       "title": "The LEGO Movie Videogame",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/b83/b8382775bded4811c7492cc5d850683a.jpg",
-      "videoId": "hEO0YJ2mzFs"
+      "videoId": "hEO0YJ2mzFs",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/b83/b8382775bded4811c7492cc5d850683a.jpg"
     },
     {
       "id": "the-outer-worlds-spacer-s-choice-edition",
       "title": "The Outer Worlds: Spacer’s Choice Edition",
       "platform": "PS4/PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/876/876b9fc85a4ab10b3e52a9ade7f9ef97.jpg",
-      "videoId": "E2dnCAurJcQ"
+      "videoId": "E2dnCAurJcQ",
+      "coverImageUrl": "https://media.rawg.io/media/games/876/876b9fc85a4ab10b3e52a9ade7f9ef97.jpg"
     },
     {
       "id": "the-texas-chain-saw-massacre",
       "title": "The Texas Chain Saw Massacre",
       "platform": "PS4/PS5",
       "priceArs": 7000,
-      "coverImageUrl": "https://media.rawg.io/media/games/5c8/5c8e3ef2677647ca5bd0ad474c2c4e16.jpg",
-      "videoId": "jxbEynEDY7Q"
+      "videoId": "jxbEynEDY7Q",
+      "coverImageUrl": "https://media.rawg.io/media/games/5c8/5c8e3ef2677647ca5bd0ad474c2c4e16.jpg"
     },
     {
       "id": "tiebreak-ace-edition",
       "title": "TIEBREAK+ Ace Edition",
       "platform": "PS4/PS5",
       "priceArs": 30000,
-      "coverImageUrl": "https://media.rawg.io/media/games/10b/10b16d1e0d5a10eb235e746b215dd8d7.jpg",
-      "videoId": "0pHI2tR9N4I"
+      "videoId": "0pHI2tR9N4I",
+      "coverImageUrl": "https://media.rawg.io/media/games/10b/10b16d1e0d5a10eb235e746b215dd8d7.jpg"
     },
     {
       "id": "titanfall-2-standard-edition",
       "title": "Titanfall 2: Standard Edition",
       "platform": "PS4/PS5",
       "priceArs": 8000,
-      "coverImageUrl": "https://media.rawg.io/media/games/569/56978b5a77f13aa2ec5d09ec81d01cad.jpg",
-      "videoId": "VqeMjHmL9eg"
+      "videoId": "VqeMjHmL9eg",
+      "coverImageUrl": "https://media.rawg.io/media/games/569/56978b5a77f13aa2ec5d09ec81d01cad.jpg"
     },
     {
       "id": "tom-clancy-s-the-division",
       "title": "Tom Clancy’s The Division",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/c73/c73c4ffebfe968ba0982a56c2b5020ef.jpg",
-      "videoId": "njfj6KwEAfg"
+      "videoId": "njfj6KwEAfg",
+      "coverImageUrl": "https://media.rawg.io/media/games/c73/c73c4ffebfe968ba0982a56c2b5020ef.jpg"
     },
     {
       "id": "tomb-raider-definitive-survivor-trilogy",
       "title": "Tomb Raider: Definitive Survivor Trilogy",
       "platform": "PS4/PS5",
       "priceArs": 5000,
-      "coverImageUrl": "https://media.rawg.io/media/games/325/325d1c734af64e754031433644cfb7f0.jpg",
-      "videoId": "lOY2x5q3omw"
+      "videoId": "lOY2x5q3omw",
+      "coverImageUrl": "https://media.rawg.io/media/games/325/325d1c734af64e754031433644cfb7f0.jpg"
     },
     {
       "id": "tony-hawk-s-pro-skater-1-2-lote-multigeneracion-deluxe",
       "title": "Tony Hawk's Pro Skater 1 + 2 - Lote Multigeneración Deluxe",
       "platform": "PS5",
       "priceArs": 24500,
-      "coverImageUrl": "https://media.rawg.io/media/games/088/0885c48293746aad6df30735f30d0836.jpg",
-      "videoId": "MjAYNZ5VdAk"
+      "videoId": "MjAYNZ5VdAk",
+      "coverImageUrl": "https://media.rawg.io/media/games/088/0885c48293746aad6df30735f30d0836.jpg"
     },
     {
       "id": "topspin-2k25-edicion-deluxe",
       "title": "TopSpin 2K25 Edición Deluxe",
       "platform": "PS4/PS5",
       "priceArs": 30000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/07e/07e5a1ad8db4379dfc58155c844b2f57.jpg",
-      "videoId": "9AnfzMjZYRg"
+      "videoId": "9AnfzMjZYRg",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/07e/07e5a1ad8db4379dfc58155c844b2f57.jpg"
     },
     {
       "id": "undisputed-championship-edition",
       "title": "Undisputed - Championship Edition",
       "platform": "PS5",
       "priceArs": 30000,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/7c9/7c9cc67546859e02d2d9cd815407b468.jpeg",
-      "videoId": "GXuP1shZQ1w"
+      "videoId": "GXuP1shZQ1w",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/7c9/7c9cc67546859e02d2d9cd815407b468.jpeg"
     },
     {
       "id": "unravel-yarny-bundle",
       "title": "Unravel Yarny Bundle",
       "platform": "PS4/PS5",
       "priceArs": 4500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/400/400cfd700b1a522c037bc2bca737ee33.jpg",
-      "videoId": "j2TmLrTl6gs"
+      "videoId": "j2TmLrTl6gs",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/400/400cfd700b1a522c037bc2bca737ee33.jpg"
     },
     {
       "id": "watch-dogs-1-watch-dogs-2-gold-editions-bundle",
       "title": "Watch Dogs 1 + Watch Dogs 2 Gold Editions Bundle",
       "platform": "PS4/PS5",
       "priceArs": 17500,
-      "coverImageUrl": "https://media.rawg.io/media/games/415/41563ce6cb061a210160687a4e5d39f6.jpg",
-      "videoId": "hf9WLmF2FCg"
+      "videoId": "hf9WLmF2FCg",
+      "coverImageUrl": "https://media.rawg.io/media/games/415/41563ce6cb061a210160687a4e5d39f6.jpg"
     },
     {
       "id": "watch-dogs-1-watch-dogs-2-standard-editions",
       "title": "Watch Dogs 1 + Watch Dogs 2 Standard Editions",
       "platform": "PS4/PS5",
       "priceArs": 16000,
-      "coverImageUrl": "https://media.rawg.io/media/games/415/41563ce6cb061a210160687a4e5d39f6.jpg",
-      "videoId": "PFko4Kut39s"
+      "videoId": "PFko4Kut39s",
+      "coverImageUrl": "https://media.rawg.io/media/games/415/41563ce6cb061a210160687a4e5d39f6.jpg"
     },
     {
       "id": "watch-dogs-2-deluxe-edition",
       "title": "Watch Dogs 2 - Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 12500,
-      "coverImageUrl": "https://media.rawg.io/media/games/415/41563ce6cb061a210160687a4e5d39f6.jpg",
-      "videoId": "pb3akRP6r0I"
+      "videoId": "pb3akRP6r0I",
+      "coverImageUrl": "https://media.rawg.io/media/games/415/41563ce6cb061a210160687a4e5d39f6.jpg"
     },
     {
       "id": "watch-dogs-complete-edition",
       "title": "WATCH_DOGS COMPLETE EDITION",
       "platform": "PS4/PS5",
       "priceArs": 9000,
-      "coverImageUrl": "https://media.rawg.io/media/games/879/879c930f9c6787c920153fa2df452eb3.jpg",
-      "videoId": "EtBh4QzZKz4"
+      "videoId": "EtBh4QzZKz4",
+      "coverImageUrl": "https://media.rawg.io/media/games/879/879c930f9c6787c920153fa2df452eb3.jpg"
     },
     {
       "id": "wobbly-life",
       "title": "Wobbly Life",
       "platform": "PS4/PS5",
       "priceArs": 20500,
-      "coverImageUrl": "https://media.rawg.io/media/screenshots/825/8254ec6963847cf351a4b96499e94f92.jpg",
-      "videoId": "TrTFrSFD1nI"
+      "videoId": "TrTFrSFD1nI",
+      "coverImageUrl": "https://media.rawg.io/media/screenshots/825/8254ec6963847cf351a4b96499e94f92.jpg"
     },
     {
       "id": "wrc-10-deluxe-edition",
       "title": "WRC 10 - Deluxe Edition",
       "platform": "PS4/PS5",
       "priceArs": 14000,
-      "coverImageUrl": "https://media.rawg.io/media/games/0ce/0ce64243e06482c5bdf5956d08cb23c5.jpg",
-      "videoId": "RWzzZwNSLzM"
+      "videoId": "RWzzZwNSLzM",
+      "coverImageUrl": "https://media.rawg.io/media/games/0ce/0ce64243e06482c5bdf5956d08cb23c5.jpg"
     },
     {
       "id": "wwe-2k26-monday-night-war-edition",
       "title": "WWE 2K26 Monday Night War Edition",
       "platform": "PS4/PS5",
       "priceArs": 68500,
-      "coverImageUrl": "https://media.rawg.io/media/games/d4b/d4b1fdea321085ab1193398cd916cc63.jpg",
-      "videoId": "lLrRA68vMCc"
+      "videoId": "lLrRA68vMCc",
+      "coverImageUrl": "https://media.rawg.io/media/games/d4b/d4b1fdea321085ab1193398cd916cc63.jpg"
     },
     {
       "id": "wwe-2k26-standard-edition",
       "title": "WWE 2K26 Standard Edition",
       "platform": "PS5",
       "priceArs": 28000,
-      "coverImageUrl": "https://media.rawg.io/media/games/d4b/d4b1fdea321085ab1193398cd916cc63.jpg",
-      "videoId": "Cs24Mg2HJFA"
+      "videoId": "Cs24Mg2HJFA",
+      "coverImageUrl": "https://media.rawg.io/media/games/d4b/d4b1fdea321085ab1193398cd916cc63.jpg"
     },
     {
       "id": "yakuza-kiwami-3-dark-ties",
       "title": "Yakuza Kiwami 3 & Dark Ties",
       "platform": "PS4/PS5",
       "priceArs": 30000,
-      "coverImageUrl": "https://media.rawg.io/media/games/910/9101d577869a5c24675b80f58d4be72c.jpg",
-      "videoId": "tlIyy-P9avw"
+      "videoId": "tlIyy-P9avw",
+      "coverImageUrl": "https://media.rawg.io/media/games/910/9101d577869a5c24675b80f58d4be72c.jpg"
     }
   ]
 }

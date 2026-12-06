@@ -21,7 +21,7 @@ export function GameCard({ game, onOpen }: { game: Game; onOpen: (game: Game) =>
         <PlatformBadge platform={game.platform} />
         {game.description && <p className="text-xs font-medium text-neon-blue">{game.description}</p>}
         <div className="mt-auto flex items-center justify-between gap-2 pt-2">
-          <PriceTag priceArs={game.priceArs} />
+          <PriceTag priceArs={game.priceArs} hidden={game.hidePrice} />
         </div>
         <WhatsAppButton
           href={buildGameWhatsAppUrl(game)}

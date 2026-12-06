@@ -62,7 +62,7 @@ export function GameplayModal({ game, onClose }: { game: Game; onClose: () => vo
         </div>
 
         <div className="mt-5 flex items-center justify-between gap-3">
-          <PriceTag priceArs={game.priceArs} size="lg" />
+          <PriceTag priceArs={game.priceArs} hidden={game.hidePrice} size="lg" />
           <WhatsAppButton href={buildGameWhatsAppUrl(game)}>Consultar por WhatsApp</WhatsAppButton>
         </div>
       </div>

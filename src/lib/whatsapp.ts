@@ -3,7 +3,9 @@ import type { Game } from "../data/types"
 import { formatArs } from "./format"
 
 export function buildGameWhatsAppUrl(game: Game): string {
-  const message = `Hola! Quiero consultar por "${game.title}" (${game.platform}) — vi el precio ${formatArs(game.priceArs)} en la web.`
+  const message = game.hidePrice
+    ? `Hola! Quiero consultar el stock de "${game.title}" (${game.platform}).`
+    : `Hola! Quiero consultar por "${game.title}" (${game.platform}) — vi el precio ${formatArs(game.priceArs)} en la web.`
   return `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`
 }
 
